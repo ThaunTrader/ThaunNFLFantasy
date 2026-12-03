@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T19:34:46+00:00",
+ "generado": "2026-12-03T18:15:17+00:00",
  "season": 2026,
  "semana": 13,
  "ligas": [
@@ -145,7 +145,7 @@
    "partido": {
     "game_id": "58813863",
     "rival": "NoHayDosSinTres",
-    "rival_record": "2-10",
+    "rival_record": "3-9",
     "local": false,
     "jugado": false,
     "mis_puntos": null,
@@ -190,7 +190,7 @@
    "partido": {
     "game_id": "58889298",
     "rival": "Hinojos Nepres 🏴‍☠️",
-    "rival_record": "8-4",
+    "rival_record": "7-5",
     "local": false,
     "jugado": false,
     "mis_puntos": null,
