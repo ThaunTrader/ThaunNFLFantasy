@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T14:01:20+00:00",
+ "generado": "2026-12-04T23:57:15+00:00",
  "ligas": [
   {
    "league_id": 324737,
@@ -92,19 +92,19 @@
    "alertas": []
   },
   {
-   "league_id": 332571,
-   "liga": "SuperFlex 3 de \"El Comisionado\"",
-   "team_id": 1694636,
-   "equipo": "Alicante Buccaneers (SF3)",
+   "league_id": 332573,
+   "liga": "Classic 10 de \"El Comisionado\"",
+   "team_id": 1694634,
+   "equipo": "Alicante Buccaneers (CLA10)",
    "tipo": "Dynasty",
-   "formato": "SuperFlex",
+   "formato": "Classic",
    "record": {
-    "victorias": 7,
-    "derrotas": 5,
+    "victorias": 2,
+    "derrotas": 10,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
-    "rank": 4
+    "pct": 0.16666667,
+    "formateado": "2-10",
+    "rank": 12
    },
    "total_roster": 24,
    "alertas": []
@@ -128,19 +128,19 @@
    "alertas": []
   },
   {
-   "league_id": 332573,
-   "liga": "Classic 10 de \"El Comisionado\"",
-   "team_id": 1694634,
-   "equipo": "Alicante Buccaneers (CLA10)",
+   "league_id": 332571,
+   "liga": "SuperFlex 3 de \"El Comisionado\"",
+   "team_id": 1694636,
+   "equipo": "Alicante Buccaneers (SF3)",
    "tipo": "Dynasty",
-   "formato": "Classic",
+   "formato": "SuperFlex",
    "record": {
-    "victorias": 2,
-    "derrotas": 10,
+    "victorias": 7,
+    "derrotas": 5,
     "empates": 0,
-    "pct": 0.16666667,
-    "formateado": "2-10",
-    "rank": 12
+    "pct": 0.5833333,
+    "formateado": "7-5",
+    "rank": 4
    },
    "total_roster": 24,
    "alertas": []

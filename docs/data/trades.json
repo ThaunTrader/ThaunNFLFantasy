@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T14:01:25+00:00",
+ "generado": "2026-12-04T23:57:23+00:00",
  "ligas": [
   {
    "league_id": 324737,
@@ -32,9 +32,9 @@
    "trades": []
   },
   {
-   "league_id": 332571,
-   "liga": "SuperFlex 3 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (SF3)",
+   "league_id": 332573,
+   "liga": "Classic 10 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (CLA10)",
    "trades": []
   },
   {
@@ -44,9 +44,9 @@
    "trades": []
   },
   {
-   "league_id": 332573,
-   "liga": "Classic 10 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (CLA10)",
+   "league_id": 332571,
+   "liga": "SuperFlex 3 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (SF3)",
    "trades": []
   },
   {
