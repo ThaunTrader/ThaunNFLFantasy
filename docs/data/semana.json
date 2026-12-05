@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:11:43+00:00",
+ "generado": "2026-12-05T01:52:40+00:00",
  "season": 2026,
  "semana": 13,
  "ligas": [
@@ -17,7 +17,7 @@
     "puntos_rival": 44.0,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.3588148,
+    "win_prob": 0.35587823,
     "decidido": null
    }
   },
@@ -46,11 +46,11 @@
     "rival_record": "6-6",
     "local": false,
     "jugado": false,
-    "mis_puntos": 13.0,
+    "mis_puntos": 15.0,
     "puntos_rival": 12.200001,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.811832,
+    "win_prob": 0.77463883,
     "decidido": null
    }
   },
@@ -68,7 +68,7 @@
     "puntos_rival": 22.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.1634061,
+    "win_prob": 0.15717036,
     "decidido": null
    }
   },
@@ -86,7 +86,43 @@
     "puntos_rival": 27.2,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.63574547,
+    "win_prob": 0.53367174,
+    "decidido": null
+   }
+  },
+  {
+   "league_id": 332573,
+   "liga": "Classic 10 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (CLA10)",
+   "partido": {
+    "game_id": "58661608",
+    "rival": "Sarda Duckrats",
+    "rival_record": "9-3",
+    "local": false,
+    "jugado": false,
+    "mis_puntos": 19.75,
+    "puntos_rival": null,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.58612674,
+    "decidido": null
+   }
+  },
+  {
+   "league_id": 332572,
+   "liga": "IDP 16 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (IDP16)",
+   "partido": {
+    "game_id": "58813414",
+    "rival": "AriSoma Saguaro🌵(🏆🏆)",
+    "rival_record": "8-4",
+    "local": false,
+    "jugado": false,
+    "mis_puntos": 6.3,
+    "puntos_rival": 51.2,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.2197764,
     "decidido": null
    }
   },
@@ -106,42 +142,6 @@
    }
   },
   {
-   "league_id": 332572,
-   "liga": "IDP 16 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (IDP16)",
-   "partido": {
-    "game_id": "58813414",
-    "rival": "AriSoma Saguaro🌵(🏆🏆)",
-    "rival_record": "8-4",
-    "local": false,
-    "jugado": false,
-    "mis_puntos": 6.3,
-    "puntos_rival": 51.2,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.23004918,
-    "decidido": null
-   }
-  },
-  {
-   "league_id": 332573,
-   "liga": "Classic 10 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (CLA10)",
-   "partido": {
-    "game_id": "58661608",
-    "rival": "Sarda Duckrats",
-    "rival_record": "9-3",
-    "local": false,
-    "jugado": false,
-    "mis_puntos": 19.75,
-    "puntos_rival": null,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.499003,
-    "decidido": null
-   }
-  },
-  {
    "league_id": 332766,
    "liga": "IDP 17 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (IDP17)",
@@ -151,11 +151,11 @@
     "rival_record": "6-6",
     "local": false,
     "jugado": false,
-    "mis_puntos": 13.0,
+    "mis_puntos": 15.0,
     "puntos_rival": 24.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.574427,
+    "win_prob": 0.5557016,
     "decidido": null
    }
   },
@@ -169,11 +169,11 @@
     "rival_record": "3-9",
     "local": false,
     "jugado": false,
-    "mis_puntos": 13.0,
+    "mis_puntos": 15.0,
     "puntos_rival": 36.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.8306742,
+    "win_prob": 0.8089462,
     "decidido": null
    }
   },
@@ -221,7 +221,7 @@
     "puntos_rival": 61.050003,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.59284115,
+    "win_prob": 0.5781936,
     "decidido": null
    }
   },
@@ -239,7 +239,7 @@
     "puntos_rival": 7.3999996,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.6487892,
+    "win_prob": 0.66424865,
     "decidido": null
    }
   },
@@ -257,7 +257,7 @@
     "puntos_rival": 30.65,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.5807855,
+    "win_prob": 0.5925367,
     "decidido": null
    }
   },
@@ -275,7 +275,7 @@
     "puntos_rival": 5.2,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.2204437,
+    "win_prob": 0.1995486,
     "decidido": null
    }
   }
