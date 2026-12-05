@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:30:04+00:00",
+ "generado": "2026-12-05T18:59:40+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -5877,12 +5877,12 @@
    }
   },
   {
-   "league_id": 332571,
-   "liga": "SuperFlex 3 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (SF3)",
+   "league_id": 332573,
+   "liga": "Classic 10 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (CLA10)",
    "nota_general": {
     "letra": "D+",
-    "valor": 3.92,
+    "valor": 4.46,
     "n": 24
    },
    "posiciones": {
@@ -5907,13 +5907,13 @@
        "hueco": "BENCH"
       },
       {
-       "nombre": "Michael Penix",
-       "equipo_nfl": "ATL",
-       "rank": "QB23",
-       "rank_ordinal": 23,
-       "nota_letra": "B",
+       "nombre": "Jalon Daniels",
+       "equipo_nfl": "TB",
+       "rank": "QB38",
+       "rank_ordinal": 38,
+       "nota_letra": "D+",
        "fuente": "fantasy",
-       "hueco": "START"
+       "hueco": "TAXI"
       },
       {
        "nombre": "Anthony Richardson",
@@ -5935,27 +5935,27 @@
       }
      ],
      "nota": {
-      "letra": "C+",
-      "valor": 5.6,
+      "letra": "C",
+      "valor": 5.0,
       "n": 5
      }
     },
     "RB": {
      "jugadores": [
       {
-       "nombre": "Bhayshul Tuten",
-       "equipo_nfl": "JAC",
-       "rank": "RB16",
-       "rank_ordinal": 16,
-       "nota_letra": "B+",
+       "nombre": "Chase Brown",
+       "equipo_nfl": "CIN",
+       "rank": "RB19",
+       "rank_ordinal": 19,
+       "nota_letra": "B",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Quinshon Judkins",
-       "equipo_nfl": "CLE",
-       "rank": "RB23",
-       "rank_ordinal": 23,
+       "nombre": "Ollie Gordon",
+       "equipo_nfl": "MIA",
+       "rank": "RB22",
+       "rank_ordinal": 22,
        "nota_letra": "B",
        "fuente": "fantasy",
        "hueco": "START"
@@ -5967,14 +5967,23 @@
        "rank_ordinal": 39,
        "nota_letra": "D+",
        "fuente": "fantasy",
-       "hueco": "START"
+       "hueco": "BENCH"
       },
       {
-       "nombre": "Zach Charbonnet",
+       "nombre": "Saquon Barkley",
+       "equipo_nfl": "PHI",
+       "rank": "RB44",
+       "rank_ordinal": 44,
+       "nota_letra": "D",
+       "fuente": "fantasy",
+       "hueco": "BENCH"
+      },
+      {
+       "nombre": "Jadarian Price",
        "equipo_nfl": "SEA",
-       "rank": "RB73",
-       "rank_ordinal": 73,
-       "nota_letra": "F",
+       "rank": "RB55",
+       "rank_ordinal": 55,
+       "nota_letra": "E",
        "fuente": "fantasy",
        "hueco": "START"
       },
@@ -5990,56 +5999,38 @@
      ],
      "nota": {
       "letra": "D+",
-      "valor": 3.8,
-      "n": 5
+      "valor": 3.67,
+      "n": 6
      }
     },
     "WR": {
      "jugadores": [
       {
-       "nombre": "Chris Olave",
-       "equipo_nfl": "NO",
-       "rank": "WR7",
-       "rank_ordinal": 7,
-       "nota_letra": "A",
+       "nombre": "Josh Downs",
+       "equipo_nfl": "KC",
+       "rank": "WR43",
+       "rank_ordinal": 43,
+       "nota_letra": "D",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Deebo Samuel",
-       "equipo_nfl": "SF",
-       "rank": "WR21",
-       "rank_ordinal": 21,
-       "nota_letra": "B",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
-       "nombre": "DeVonta Smith",
-       "equipo_nfl": "PHI",
-       "rank": "WR28",
-       "rank_ordinal": 28,
-       "nota_letra": "C+",
+       "nombre": "Jaylen Waddle",
+       "equipo_nfl": "DEN",
+       "rank": "WR44",
+       "rank_ordinal": 44,
+       "nota_letra": "D",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Malachi Fields",
-       "equipo_nfl": "NYG",
-       "rank": "WR49",
-       "rank_ordinal": 49,
-       "nota_letra": "E+",
+       "nombre": "Ladd McConkey",
+       "equipo_nfl": "LAC",
+       "rank": "WR68",
+       "rank_ordinal": 68,
+       "nota_letra": "F",
        "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
-       "nombre": "Jaylin Noel",
-       "equipo_nfl": "HOU",
-       "rank": "WR55",
-       "rank_ordinal": 55,
-       "nota_letra": "E",
-       "fuente": "fantasy",
-       "hueco": "INJURED"
+       "hueco": "START"
       },
       {
        "nombre": "Ted Hurst",
@@ -6058,21 +6049,12 @@
        "nota_letra": "F",
        "fuente": "fantasy",
        "hueco": "BENCH"
-      },
-      {
-       "nombre": "Ja'Kobi Lane",
-       "equipo_nfl": "BAL",
-       "rank": "WR132",
-       "rank_ordinal": 132,
-       "nota_letra": "F",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
       }
      ],
      "nota": {
-      "letra": "D",
-      "valor": 3.12,
-      "n": 8
+      "letra": "E",
+      "valor": 1.2,
+      "n": 5
      }
     },
     "TE": {
@@ -6096,6 +6078,33 @@
        "hueco": "BENCH"
       },
       {
+       "nombre": "Kyle Pitts",
+       "equipo_nfl": "ATL",
+       "rank": "TE22",
+       "rank_ordinal": 22,
+       "nota_letra": "B",
+       "fuente": "fantasy",
+       "hueco": "START"
+      },
+      {
+       "nombre": "Eli Raridon",
+       "equipo_nfl": "NE",
+       "rank": "TE32",
+       "rank_ordinal": 32,
+       "nota_letra": "C",
+       "fuente": "fantasy",
+       "hueco": "BENCH"
+      },
+      {
+       "nombre": "Oronde Gadsden",
+       "equipo_nfl": "LAC",
+       "rank": "TE43",
+       "rank_ordinal": 43,
+       "nota_letra": "D",
+       "fuente": "fantasy",
+       "hueco": "BENCH"
+      },
+      {
        "nombre": "Matt Hibner",
        "equipo_nfl": "BAL",
        "rank": "TE54",
@@ -6103,39 +6112,48 @@
        "nota_letra": "E+",
        "fuente": "fantasy",
        "hueco": "TAXI"
-      },
-      {
-       "nombre": "Sam Roush",
-       "equipo_nfl": "CHI",
-       "rank": "TE60",
-       "rank_ordinal": 60,
-       "nota_letra": "E",
-       "fuente": "fantasy",
-       "hueco": "START"
-      },
-      {
-       "nombre": "Terrance Ferguson",
-       "equipo_nfl": "LAR",
-       "rank": "TE67",
-       "rank_ordinal": 67,
-       "nota_letra": "F",
-       "fuente": "fantasy",
-       "hueco": "INJURED"
-      },
-      {
-       "nombre": "Eli Stowers",
-       "equipo_nfl": "PHI",
-       "rank": "TE94",
-       "rank_ordinal": 94,
-       "nota_letra": "F",
-       "fuente": "fantasy",
-       "hueco": "TAXI"
       }
      ],
      "nota": {
-      "letra": "D+",
-      "valor": 3.67,
+      "letra": "C+",
+      "valor": 6.0,
       "n": 6
+     }
+    },
+    "K": {
+     "jugadores": [
+      {
+       "nombre": "Chase McLaughlin",
+       "equipo_nfl": "TB",
+       "rank": "K9",
+       "rank_ordinal": 9,
+       "nota_letra": "A",
+       "fuente": "fantasy",
+       "hueco": "START"
+      }
+     ],
+     "nota": {
+      "letra": "A",
+      "valor": 9.0,
+      "n": 1
+     }
+    },
+    "D/ST": {
+     "jugadores": [
+      {
+       "nombre": "Cincinnati Bengals",
+       "equipo_nfl": "CIN",
+       "rank": "D/ST11",
+       "rank_ordinal": 11,
+       "nota_letra": "A",
+       "fuente": "fantasy",
+       "hueco": "START"
+      }
+     ],
+     "nota": {
+      "letra": "A",
+      "valor": 9.0,
+      "n": 1
      }
     }
    },
@@ -6152,118 +6170,145 @@
          "nota_letra": "A",
          "fuente": "fantasy",
          "hueco": "START"
-        },
-        {
-         "nombre": "Michael Penix",
-         "equipo_nfl": "ATL",
-         "rank": "QB23",
-         "rank_ordinal": 23,
-         "nota_letra": "B",
-         "fuente": "fantasy",
-         "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "B+",
-        "valor": 8.0,
-        "n": 2
+        "letra": "A",
+        "valor": 9.0,
+        "n": 1
        }
       },
       "RB": {
        "jugadores": [
         {
-         "nombre": "Bhayshul Tuten",
-         "equipo_nfl": "JAC",
-         "rank": "RB16",
-         "rank_ordinal": 16,
-         "nota_letra": "B+",
-         "fuente": "fantasy",
-         "hueco": "START"
-        },
-        {
-         "nombre": "Quinshon Judkins",
-         "equipo_nfl": "CLE",
-         "rank": "RB23",
-         "rank_ordinal": 23,
+         "nombre": "Chase Brown",
+         "equipo_nfl": "CIN",
+         "rank": "RB19",
+         "rank_ordinal": 19,
          "nota_letra": "B",
          "fuente": "fantasy",
          "hueco": "START"
         },
         {
-         "nombre": "Kyle Monangai",
-         "equipo_nfl": "CHI",
-         "rank": "RB39",
-         "rank_ordinal": 39,
-         "nota_letra": "D+",
+         "nombre": "Ollie Gordon",
+         "equipo_nfl": "MIA",
+         "rank": "RB22",
+         "rank_ordinal": 22,
+         "nota_letra": "B",
          "fuente": "fantasy",
          "hueco": "START"
         },
         {
-         "nombre": "Zach Charbonnet",
+         "nombre": "Jadarian Price",
          "equipo_nfl": "SEA",
-         "rank": "RB73",
-         "rank_ordinal": 73,
-         "nota_letra": "F",
-         "fuente": "fantasy",
-         "hueco": "START"
-        }
-       ],
-       "nota": {
-        "letra": "C",
-        "valor": 4.75,
-        "n": 4
-       }
-      },
-      "WR": {
-       "jugadores": [
-        {
-         "nombre": "Chris Olave",
-         "equipo_nfl": "NO",
-         "rank": "WR7",
-         "rank_ordinal": 7,
-         "nota_letra": "A",
-         "fuente": "fantasy",
-         "hueco": "START"
-        },
-        {
-         "nombre": "DeVonta Smith",
-         "equipo_nfl": "PHI",
-         "rank": "WR28",
-         "rank_ordinal": 28,
-         "nota_letra": "C+",
-         "fuente": "fantasy",
-         "hueco": "START"
-        }
-       ],
-       "nota": {
-        "letra": "B+",
-        "valor": 7.5,
-        "n": 2
-       }
-      },
-      "TE": {
-       "jugadores": [
-        {
-         "nombre": "Sam Roush",
-         "equipo_nfl": "CHI",
-         "rank": "TE60",
-         "rank_ordinal": 60,
+         "rank": "RB55",
+         "rank_ordinal": 55,
          "nota_letra": "E",
          "fuente": "fantasy",
          "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "E",
-        "valor": 1.0,
+        "letra": "C",
+        "valor": 5.0,
+        "n": 3
+       }
+      },
+      "WR": {
+       "jugadores": [
+        {
+         "nombre": "Josh Downs",
+         "equipo_nfl": "KC",
+         "rank": "WR43",
+         "rank_ordinal": 43,
+         "nota_letra": "D",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
+         "nombre": "Jaylen Waddle",
+         "equipo_nfl": "DEN",
+         "rank": "WR44",
+         "rank_ordinal": 44,
+         "nota_letra": "D",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
+         "nombre": "Ladd McConkey",
+         "equipo_nfl": "LAC",
+         "rank": "WR68",
+         "rank_ordinal": 68,
+         "nota_letra": "F",
+         "fuente": "fantasy",
+         "hueco": "START"
+        }
+       ],
+       "nota": {
+        "letra": "E+",
+        "valor": 2.0,
+        "n": 3
+       }
+      },
+      "TE": {
+       "jugadores": [
+        {
+         "nombre": "Kyle Pitts",
+         "equipo_nfl": "ATL",
+         "rank": "TE22",
+         "rank_ordinal": 22,
+         "nota_letra": "B",
+         "fuente": "fantasy",
+         "hueco": "START"
+        }
+       ],
+       "nota": {
+        "letra": "B",
+        "valor": 7.0,
+        "n": 1
+       }
+      },
+      "K": {
+       "jugadores": [
+        {
+         "nombre": "Chase McLaughlin",
+         "equipo_nfl": "TB",
+         "rank": "K9",
+         "rank_ordinal": 9,
+         "nota_letra": "A",
+         "fuente": "fantasy",
+         "hueco": "START"
+        }
+       ],
+       "nota": {
+        "letra": "A",
+        "valor": 9.0,
+        "n": 1
+       }
+      },
+      "D/ST": {
+       "jugadores": [
+        {
+         "nombre": "Cincinnati Bengals",
+         "equipo_nfl": "CIN",
+         "rank": "D/ST11",
+         "rank_ordinal": 11,
+         "nota_letra": "A",
+         "fuente": "fantasy",
+         "hueco": "START"
+        }
+       ],
+       "nota": {
+        "letra": "A",
+        "valor": 9.0,
         "n": 1
        }
       }
      },
      "nota": {
       "letra": "C+",
-      "valor": 5.67,
-      "n": 9
+      "valor": 5.5,
+      "n": 10
      }
     },
     "BENCH": {
@@ -6295,26 +6340,35 @@
         "n": 2
        }
       },
-      "WR": {
+      "RB": {
        "jugadores": [
         {
-         "nombre": "Deebo Samuel",
-         "equipo_nfl": "SF",
-         "rank": "WR21",
-         "rank_ordinal": 21,
-         "nota_letra": "B",
+         "nombre": "Kyle Monangai",
+         "equipo_nfl": "CHI",
+         "rank": "RB39",
+         "rank_ordinal": 39,
+         "nota_letra": "D+",
          "fuente": "fantasy",
          "hueco": "BENCH"
         },
         {
-         "nombre": "Malachi Fields",
-         "equipo_nfl": "NYG",
-         "rank": "WR49",
-         "rank_ordinal": 49,
-         "nota_letra": "E+",
+         "nombre": "Saquon Barkley",
+         "equipo_nfl": "PHI",
+         "rank": "RB44",
+         "rank_ordinal": 44,
+         "nota_letra": "D",
          "fuente": "fantasy",
          "hueco": "BENCH"
-        },
+        }
+       ],
+       "nota": {
+        "letra": "D+",
+        "valor": 3.5,
+        "n": 2
+       }
+      },
+      "WR": {
+       "jugadores": [
         {
          "nombre": "Ted Hurst",
          "equipo_nfl": "TB",
@@ -6332,21 +6386,12 @@
          "nota_letra": "F",
          "fuente": "fantasy",
          "hueco": "BENCH"
-        },
-        {
-         "nombre": "Ja'Kobi Lane",
-         "equipo_nfl": "BAL",
-         "rank": "WR132",
-         "rank_ordinal": 132,
-         "nota_letra": "F",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
         }
        ],
        "nota": {
-        "letra": "E+",
-        "valor": 1.8,
-        "n": 5
+        "letra": "F",
+        "valor": 0.0,
+        "n": 2
        }
       },
       "TE": {
@@ -6368,25 +6413,52 @@
          "nota_letra": "A",
          "fuente": "fantasy",
          "hueco": "BENCH"
+        },
+        {
+         "nombre": "Eli Raridon",
+         "equipo_nfl": "NE",
+         "rank": "TE32",
+         "rank_ordinal": 32,
+         "nota_letra": "C",
+         "fuente": "fantasy",
+         "hueco": "BENCH"
+        },
+        {
+         "nombre": "Oronde Gadsden",
+         "equipo_nfl": "LAC",
+         "rank": "TE43",
+         "rank_ordinal": 43,
+         "nota_letra": "D",
+         "fuente": "fantasy",
+         "hueco": "BENCH"
         }
        ],
        "nota": {
-        "letra": "A+",
-        "valor": 9.5,
-        "n": 2
+        "letra": "B",
+        "valor": 6.75,
+        "n": 4
        }
       }
      },
      "nota": {
-      "letra": "D+",
-      "valor": 4.44,
-      "n": 9
+      "letra": "C",
+      "valor": 4.6,
+      "n": 10
      }
     },
     "TAXI": {
      "posiciones": {
       "QB": {
        "jugadores": [
+        {
+         "nombre": "Jalon Daniels",
+         "equipo_nfl": "TB",
+         "rank": "QB38",
+         "rank_ordinal": 38,
+         "nota_letra": "D+",
+         "fuente": "fantasy",
+         "hueco": "TAXI"
+        },
         {
          "nombre": "Ty Simpson",
          "equipo_nfl": "LAR",
@@ -6398,9 +6470,9 @@
         }
        ],
        "nota": {
-        "letra": "F",
-        "valor": 0.0,
-        "n": 1
+        "letra": "E+",
+        "valor": 2.0,
+        "n": 2
        }
       },
       "TE": {
@@ -6413,27 +6485,18 @@
          "nota_letra": "E+",
          "fuente": "fantasy",
          "hueco": "TAXI"
-        },
-        {
-         "nombre": "Eli Stowers",
-         "equipo_nfl": "PHI",
-         "rank": "TE94",
-         "rank_ordinal": 94,
-         "nota_letra": "F",
-         "fuente": "fantasy",
-         "hueco": "TAXI"
         }
        ],
        "nota": {
-        "letra": "E",
-        "valor": 1.0,
-        "n": 2
+        "letra": "E+",
+        "valor": 2.0,
+        "n": 1
        }
       }
      },
      "nota": {
-      "letra": "E",
-      "valor": 0.67,
+      "letra": "E+",
+      "valor": 2.0,
       "n": 3
      }
     },
@@ -6456,48 +6519,12 @@
         "valor": 0.0,
         "n": 1
        }
-      },
-      "WR": {
-       "jugadores": [
-        {
-         "nombre": "Jaylin Noel",
-         "equipo_nfl": "HOU",
-         "rank": "WR55",
-         "rank_ordinal": 55,
-         "nota_letra": "E",
-         "fuente": "fantasy",
-         "hueco": "INJURED"
-        }
-       ],
-       "nota": {
-        "letra": "E",
-        "valor": 1.0,
-        "n": 1
-       }
-      },
-      "TE": {
-       "jugadores": [
-        {
-         "nombre": "Terrance Ferguson",
-         "equipo_nfl": "LAR",
-         "rank": "TE67",
-         "rank_ordinal": 67,
-         "nota_letra": "F",
-         "fuente": "fantasy",
-         "hueco": "INJURED"
-        }
-       ],
-       "nota": {
-        "letra": "F",
-        "valor": 0.0,
-        "n": 1
-       }
       }
      },
      "nota": {
       "letra": "F",
-      "valor": 0.33,
-      "n": 3
+      "valor": 0.0,
+      "n": 1
      }
     }
    }
@@ -7867,12 +7894,12 @@
    }
   },
   {
-   "league_id": 332573,
-   "liga": "Classic 10 de \"El Comisionado\"",
-   "equipo": "Alicante Buccaneers (CLA10)",
+   "league_id": 332571,
+   "liga": "SuperFlex 3 de \"El Comisionado\"",
+   "equipo": "Alicante Buccaneers (SF3)",
    "nota_general": {
     "letra": "D+",
-    "valor": 4.46,
+    "valor": 3.92,
     "n": 24
    },
    "posiciones": {
@@ -7897,13 +7924,13 @@
        "hueco": "BENCH"
       },
       {
-       "nombre": "Jalon Daniels",
-       "equipo_nfl": "TB",
-       "rank": "QB38",
-       "rank_ordinal": 38,
-       "nota_letra": "D+",
+       "nombre": "Michael Penix",
+       "equipo_nfl": "ATL",
+       "rank": "QB23",
+       "rank_ordinal": 23,
+       "nota_letra": "B",
        "fuente": "fantasy",
-       "hueco": "TAXI"
+       "hueco": "START"
       },
       {
        "nombre": "Anthony Richardson",
@@ -7925,27 +7952,27 @@
       }
      ],
      "nota": {
-      "letra": "C",
-      "valor": 5.0,
+      "letra": "C+",
+      "valor": 5.6,
       "n": 5
      }
     },
     "RB": {
      "jugadores": [
       {
-       "nombre": "Chase Brown",
-       "equipo_nfl": "CIN",
-       "rank": "RB19",
-       "rank_ordinal": 19,
-       "nota_letra": "B",
+       "nombre": "Bhayshul Tuten",
+       "equipo_nfl": "JAC",
+       "rank": "RB16",
+       "rank_ordinal": 16,
+       "nota_letra": "B+",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Ollie Gordon",
-       "equipo_nfl": "MIA",
-       "rank": "RB22",
-       "rank_ordinal": 22,
+       "nombre": "Quinshon Judkins",
+       "equipo_nfl": "CLE",
+       "rank": "RB23",
+       "rank_ordinal": 23,
        "nota_letra": "B",
        "fuente": "fantasy",
        "hueco": "START"
@@ -7957,23 +7984,14 @@
        "rank_ordinal": 39,
        "nota_letra": "D+",
        "fuente": "fantasy",
-       "hueco": "BENCH"
+       "hueco": "START"
       },
       {
-       "nombre": "Saquon Barkley",
-       "equipo_nfl": "PHI",
-       "rank": "RB44",
-       "rank_ordinal": 44,
-       "nota_letra": "D",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
-       "nombre": "Jadarian Price",
+       "nombre": "Zach Charbonnet",
        "equipo_nfl": "SEA",
-       "rank": "RB55",
-       "rank_ordinal": 55,
-       "nota_letra": "E",
+       "rank": "RB73",
+       "rank_ordinal": 73,
+       "nota_letra": "F",
        "fuente": "fantasy",
        "hueco": "START"
       },
@@ -7989,38 +8007,56 @@
      ],
      "nota": {
       "letra": "D+",
-      "valor": 3.67,
-      "n": 6
+      "valor": 3.8,
+      "n": 5
      }
     },
     "WR": {
      "jugadores": [
       {
-       "nombre": "Josh Downs",
-       "equipo_nfl": "KC",
-       "rank": "WR43",
-       "rank_ordinal": 43,
-       "nota_letra": "D",
+       "nombre": "Chris Olave",
+       "equipo_nfl": "NO",
+       "rank": "WR7",
+       "rank_ordinal": 7,
+       "nota_letra": "A",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Jaylen Waddle",
-       "equipo_nfl": "DEN",
-       "rank": "WR44",
-       "rank_ordinal": 44,
-       "nota_letra": "D",
+       "nombre": "Deebo Samuel",
+       "equipo_nfl": "SF",
+       "rank": "WR21",
+       "rank_ordinal": 21,
+       "nota_letra": "B",
+       "fuente": "fantasy",
+       "hueco": "BENCH"
+      },
+      {
+       "nombre": "DeVonta Smith",
+       "equipo_nfl": "PHI",
+       "rank": "WR28",
+       "rank_ordinal": 28,
+       "nota_letra": "C+",
        "fuente": "fantasy",
        "hueco": "START"
       },
       {
-       "nombre": "Ladd McConkey",
-       "equipo_nfl": "LAC",
-       "rank": "WR68",
-       "rank_ordinal": 68,
-       "nota_letra": "F",
+       "nombre": "Malachi Fields",
+       "equipo_nfl": "NYG",
+       "rank": "WR49",
+       "rank_ordinal": 49,
+       "nota_letra": "E+",
        "fuente": "fantasy",
-       "hueco": "START"
+       "hueco": "BENCH"
+      },
+      {
+       "nombre": "Jaylin Noel",
+       "equipo_nfl": "HOU",
+       "rank": "WR55",
+       "rank_ordinal": 55,
+       "nota_letra": "E",
+       "fuente": "fantasy",
+       "hueco": "INJURED"
       },
       {
        "nombre": "Ted Hurst",
@@ -8039,12 +8075,21 @@
        "nota_letra": "F",
        "fuente": "fantasy",
        "hueco": "BENCH"
+      },
+      {
+       "nombre": "Ja'Kobi Lane",
+       "equipo_nfl": "BAL",
+       "rank": "WR132",
+       "rank_ordinal": 132,
+       "nota_letra": "F",
+       "fuente": "fantasy",
+       "hueco": "BENCH"
       }
      ],
      "nota": {
-      "letra": "E",
-      "valor": 1.2,
-      "n": 5
+      "letra": "D",
+      "valor": 3.12,
+      "n": 8
      }
     },
     "TE": {
@@ -8068,33 +8113,6 @@
        "hueco": "BENCH"
       },
       {
-       "nombre": "Kyle Pitts",
-       "equipo_nfl": "ATL",
-       "rank": "TE22",
-       "rank_ordinal": 22,
-       "nota_letra": "B",
-       "fuente": "fantasy",
-       "hueco": "START"
-      },
-      {
-       "nombre": "Eli Raridon",
-       "equipo_nfl": "NE",
-       "rank": "TE32",
-       "rank_ordinal": 32,
-       "nota_letra": "C",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
-       "nombre": "Oronde Gadsden",
-       "equipo_nfl": "LAC",
-       "rank": "TE43",
-       "rank_ordinal": 43,
-       "nota_letra": "D",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
        "nombre": "Matt Hibner",
        "equipo_nfl": "BAL",
        "rank": "TE54",
@@ -8102,48 +8120,39 @@
        "nota_letra": "E+",
        "fuente": "fantasy",
        "hueco": "TAXI"
+      },
+      {
+       "nombre": "Sam Roush",
+       "equipo_nfl": "CHI",
+       "rank": "TE60",
+       "rank_ordinal": 60,
+       "nota_letra": "E",
+       "fuente": "fantasy",
+       "hueco": "START"
+      },
+      {
+       "nombre": "Terrance Ferguson",
+       "equipo_nfl": "LAR",
+       "rank": "TE67",
+       "rank_ordinal": 67,
+       "nota_letra": "F",
+       "fuente": "fantasy",
+       "hueco": "INJURED"
+      },
+      {
+       "nombre": "Eli Stowers",
+       "equipo_nfl": "PHI",
+       "rank": "TE94",
+       "rank_ordinal": 94,
+       "nota_letra": "F",
+       "fuente": "fantasy",
+       "hueco": "TAXI"
       }
      ],
      "nota": {
-      "letra": "C+",
-      "valor": 6.0,
+      "letra": "D+",
+      "valor": 3.67,
       "n": 6
-     }
-    },
-    "K": {
-     "jugadores": [
-      {
-       "nombre": "Chase McLaughlin",
-       "equipo_nfl": "TB",
-       "rank": "K9",
-       "rank_ordinal": 9,
-       "nota_letra": "A",
-       "fuente": "fantasy",
-       "hueco": "START"
-      }
-     ],
-     "nota": {
-      "letra": "A",
-      "valor": 9.0,
-      "n": 1
-     }
-    },
-    "D/ST": {
-     "jugadores": [
-      {
-       "nombre": "Cincinnati Bengals",
-       "equipo_nfl": "CIN",
-       "rank": "D/ST11",
-       "rank_ordinal": 11,
-       "nota_letra": "A",
-       "fuente": "fantasy",
-       "hueco": "START"
-      }
-     ],
-     "nota": {
-      "letra": "A",
-      "valor": 9.0,
-      "n": 1
      }
     }
    },
@@ -8160,145 +8169,118 @@
          "nota_letra": "A",
          "fuente": "fantasy",
          "hueco": "START"
+        },
+        {
+         "nombre": "Michael Penix",
+         "equipo_nfl": "ATL",
+         "rank": "QB23",
+         "rank_ordinal": 23,
+         "nota_letra": "B",
+         "fuente": "fantasy",
+         "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "A",
-        "valor": 9.0,
-        "n": 1
+        "letra": "B+",
+        "valor": 8.0,
+        "n": 2
        }
       },
       "RB": {
        "jugadores": [
         {
-         "nombre": "Chase Brown",
-         "equipo_nfl": "CIN",
-         "rank": "RB19",
-         "rank_ordinal": 19,
+         "nombre": "Bhayshul Tuten",
+         "equipo_nfl": "JAC",
+         "rank": "RB16",
+         "rank_ordinal": 16,
+         "nota_letra": "B+",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
+         "nombre": "Quinshon Judkins",
+         "equipo_nfl": "CLE",
+         "rank": "RB23",
+         "rank_ordinal": 23,
          "nota_letra": "B",
          "fuente": "fantasy",
          "hueco": "START"
         },
         {
-         "nombre": "Ollie Gordon",
-         "equipo_nfl": "MIA",
-         "rank": "RB22",
-         "rank_ordinal": 22,
-         "nota_letra": "B",
+         "nombre": "Kyle Monangai",
+         "equipo_nfl": "CHI",
+         "rank": "RB39",
+         "rank_ordinal": 39,
+         "nota_letra": "D+",
          "fuente": "fantasy",
          "hueco": "START"
         },
         {
-         "nombre": "Jadarian Price",
+         "nombre": "Zach Charbonnet",
          "equipo_nfl": "SEA",
-         "rank": "RB55",
-         "rank_ordinal": 55,
-         "nota_letra": "E",
-         "fuente": "fantasy",
-         "hueco": "START"
-        }
-       ],
-       "nota": {
-        "letra": "C",
-        "valor": 5.0,
-        "n": 3
-       }
-      },
-      "WR": {
-       "jugadores": [
-        {
-         "nombre": "Josh Downs",
-         "equipo_nfl": "KC",
-         "rank": "WR43",
-         "rank_ordinal": 43,
-         "nota_letra": "D",
-         "fuente": "fantasy",
-         "hueco": "START"
-        },
-        {
-         "nombre": "Jaylen Waddle",
-         "equipo_nfl": "DEN",
-         "rank": "WR44",
-         "rank_ordinal": 44,
-         "nota_letra": "D",
-         "fuente": "fantasy",
-         "hueco": "START"
-        },
-        {
-         "nombre": "Ladd McConkey",
-         "equipo_nfl": "LAC",
-         "rank": "WR68",
-         "rank_ordinal": 68,
+         "rank": "RB73",
+         "rank_ordinal": 73,
          "nota_letra": "F",
          "fuente": "fantasy",
          "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "E+",
-        "valor": 2.0,
-        "n": 3
+        "letra": "C",
+        "valor": 4.75,
+        "n": 4
+       }
+      },
+      "WR": {
+       "jugadores": [
+        {
+         "nombre": "Chris Olave",
+         "equipo_nfl": "NO",
+         "rank": "WR7",
+         "rank_ordinal": 7,
+         "nota_letra": "A",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
+         "nombre": "DeVonta Smith",
+         "equipo_nfl": "PHI",
+         "rank": "WR28",
+         "rank_ordinal": 28,
+         "nota_letra": "C+",
+         "fuente": "fantasy",
+         "hueco": "START"
+        }
+       ],
+       "nota": {
+        "letra": "B+",
+        "valor": 7.5,
+        "n": 2
        }
       },
       "TE": {
        "jugadores": [
         {
-         "nombre": "Kyle Pitts",
-         "equipo_nfl": "ATL",
-         "rank": "TE22",
-         "rank_ordinal": 22,
-         "nota_letra": "B",
+         "nombre": "Sam Roush",
+         "equipo_nfl": "CHI",
+         "rank": "TE60",
+         "rank_ordinal": 60,
+         "nota_letra": "E",
          "fuente": "fantasy",
          "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "B",
-        "valor": 7.0,
-        "n": 1
-       }
-      },
-      "K": {
-       "jugadores": [
-        {
-         "nombre": "Chase McLaughlin",
-         "equipo_nfl": "TB",
-         "rank": "K9",
-         "rank_ordinal": 9,
-         "nota_letra": "A",
-         "fuente": "fantasy",
-         "hueco": "START"
-        }
-       ],
-       "nota": {
-        "letra": "A",
-        "valor": 9.0,
-        "n": 1
-       }
-      },
-      "D/ST": {
-       "jugadores": [
-        {
-         "nombre": "Cincinnati Bengals",
-         "equipo_nfl": "CIN",
-         "rank": "D/ST11",
-         "rank_ordinal": 11,
-         "nota_letra": "A",
-         "fuente": "fantasy",
-         "hueco": "START"
-        }
-       ],
-       "nota": {
-        "letra": "A",
-        "valor": 9.0,
+        "letra": "E",
+        "valor": 1.0,
         "n": 1
        }
       }
      },
      "nota": {
       "letra": "C+",
-      "valor": 5.5,
-      "n": 10
+      "valor": 5.67,
+      "n": 9
      }
     },
     "BENCH": {
@@ -8330,35 +8312,26 @@
         "n": 2
        }
       },
-      "RB": {
+      "WR": {
        "jugadores": [
         {
-         "nombre": "Kyle Monangai",
-         "equipo_nfl": "CHI",
-         "rank": "RB39",
-         "rank_ordinal": 39,
-         "nota_letra": "D+",
+         "nombre": "Deebo Samuel",
+         "equipo_nfl": "SF",
+         "rank": "WR21",
+         "rank_ordinal": 21,
+         "nota_letra": "B",
          "fuente": "fantasy",
          "hueco": "BENCH"
         },
         {
-         "nombre": "Saquon Barkley",
-         "equipo_nfl": "PHI",
-         "rank": "RB44",
-         "rank_ordinal": 44,
-         "nota_letra": "D",
+         "nombre": "Malachi Fields",
+         "equipo_nfl": "NYG",
+         "rank": "WR49",
+         "rank_ordinal": 49,
+         "nota_letra": "E+",
          "fuente": "fantasy",
          "hueco": "BENCH"
-        }
-       ],
-       "nota": {
-        "letra": "D+",
-        "valor": 3.5,
-        "n": 2
-       }
-      },
-      "WR": {
-       "jugadores": [
+        },
         {
          "nombre": "Ted Hurst",
          "equipo_nfl": "TB",
@@ -8376,12 +8349,21 @@
          "nota_letra": "F",
          "fuente": "fantasy",
          "hueco": "BENCH"
+        },
+        {
+         "nombre": "Ja'Kobi Lane",
+         "equipo_nfl": "BAL",
+         "rank": "WR132",
+         "rank_ordinal": 132,
+         "nota_letra": "F",
+         "fuente": "fantasy",
+         "hueco": "BENCH"
         }
        ],
        "nota": {
-        "letra": "F",
-        "valor": 0.0,
-        "n": 2
+        "letra": "E+",
+        "valor": 1.8,
+        "n": 5
        }
       },
       "TE": {
@@ -8403,52 +8385,25 @@
          "nota_letra": "A",
          "fuente": "fantasy",
          "hueco": "BENCH"
-        },
-        {
-         "nombre": "Eli Raridon",
-         "equipo_nfl": "NE",
-         "rank": "TE32",
-         "rank_ordinal": 32,
-         "nota_letra": "C",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
-        },
-        {
-         "nombre": "Oronde Gadsden",
-         "equipo_nfl": "LAC",
-         "rank": "TE43",
-         "rank_ordinal": 43,
-         "nota_letra": "D",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
         }
        ],
        "nota": {
-        "letra": "B",
-        "valor": 6.75,
-        "n": 4
+        "letra": "A+",
+        "valor": 9.5,
+        "n": 2
        }
       }
      },
      "nota": {
-      "letra": "C",
-      "valor": 4.6,
-      "n": 10
+      "letra": "D+",
+      "valor": 4.44,
+      "n": 9
      }
     },
     "TAXI": {
      "posiciones": {
       "QB": {
        "jugadores": [
-        {
-         "nombre": "Jalon Daniels",
-         "equipo_nfl": "TB",
-         "rank": "QB38",
-         "rank_ordinal": 38,
-         "nota_letra": "D+",
-         "fuente": "fantasy",
-         "hueco": "TAXI"
-        },
         {
          "nombre": "Ty Simpson",
          "equipo_nfl": "LAR",
@@ -8460,9 +8415,9 @@
         }
        ],
        "nota": {
-        "letra": "E+",
-        "valor": 2.0,
-        "n": 2
+        "letra": "F",
+        "valor": 0.0,
+        "n": 1
        }
       },
       "TE": {
@@ -8475,18 +8430,27 @@
          "nota_letra": "E+",
          "fuente": "fantasy",
          "hueco": "TAXI"
+        },
+        {
+         "nombre": "Eli Stowers",
+         "equipo_nfl": "PHI",
+         "rank": "TE94",
+         "rank_ordinal": 94,
+         "nota_letra": "F",
+         "fuente": "fantasy",
+         "hueco": "TAXI"
         }
        ],
        "nota": {
-        "letra": "E+",
-        "valor": 2.0,
-        "n": 1
+        "letra": "E",
+        "valor": 1.0,
+        "n": 2
        }
       }
      },
      "nota": {
-      "letra": "E+",
-      "valor": 2.0,
+      "letra": "E",
+      "valor": 0.67,
       "n": 3
      }
     },
@@ -8509,12 +8473,48 @@
         "valor": 0.0,
         "n": 1
        }
+      },
+      "WR": {
+       "jugadores": [
+        {
+         "nombre": "Jaylin Noel",
+         "equipo_nfl": "HOU",
+         "rank": "WR55",
+         "rank_ordinal": 55,
+         "nota_letra": "E",
+         "fuente": "fantasy",
+         "hueco": "INJURED"
+        }
+       ],
+       "nota": {
+        "letra": "E",
+        "valor": 1.0,
+        "n": 1
+       }
+      },
+      "TE": {
+       "jugadores": [
+        {
+         "nombre": "Terrance Ferguson",
+         "equipo_nfl": "LAR",
+         "rank": "TE67",
+         "rank_ordinal": 67,
+         "nota_letra": "F",
+         "fuente": "fantasy",
+         "hueco": "INJURED"
+        }
+       ],
+       "nota": {
+        "letra": "F",
+        "valor": 0.0,
+        "n": 1
+       }
       }
      },
      "nota": {
       "letra": "F",
-      "valor": 0.0,
-      "n": 1
+      "valor": 0.33,
+      "n": 3
      }
     }
    }
