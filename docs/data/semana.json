@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T01:02:44+00:00",
+ "generado": "2026-12-06T08:56:17+00:00",
  "season": 2026,
  "semana": 13,
  "ligas": [
@@ -17,7 +17,7 @@
     "puntos_rival": 44.0,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.3665835,
+    "win_prob": 0.4244441,
     "decidido": null
    }
   },
@@ -50,7 +50,7 @@
     "puntos_rival": 12.200001,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.82688934,
+    "win_prob": 0.8632468,
     "decidido": null
    }
   },
@@ -68,7 +68,7 @@
     "puntos_rival": 22.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.16152567,
+    "win_prob": 0.1623423,
     "decidido": null
    }
   },
@@ -86,7 +86,7 @@
     "puntos_rival": 27.2,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.58238524,
+    "win_prob": 0.581163,
     "decidido": null
    }
   },
@@ -104,7 +104,7 @@
     "puntos_rival": null,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.49531543,
+    "win_prob": 0.496994,
     "decidido": null
    }
   },
@@ -122,7 +122,7 @@
     "puntos_rival": 52.2,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.24011844,
+    "win_prob": 0.24198395,
     "decidido": null
    }
   },
@@ -155,7 +155,7 @@
     "puntos_rival": 24.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.60838664,
+    "win_prob": 0.60821164,
     "decidido": null
    }
   },
@@ -173,7 +173,7 @@
     "puntos_rival": 38.5,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.8514273,
+    "win_prob": 0.8508878,
     "decidido": null
    }
   },
@@ -221,7 +221,7 @@
     "puntos_rival": 62.050003,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.55234134,
+    "win_prob": 0.5512519,
     "decidido": null
    }
   },
@@ -239,7 +239,7 @@
     "puntos_rival": 7.3999996,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.6036223,
+    "win_prob": 0.6053677,
     "decidido": null
    }
   },
@@ -257,7 +257,7 @@
     "puntos_rival": 30.65,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.5958551,
+    "win_prob": 0.59724474,
     "decidido": null
    }
   },
@@ -275,7 +275,7 @@
     "puntos_rival": 5.2,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.20688455,
+    "win_prob": 0.20893523,
     "decidido": null
    }
   }
