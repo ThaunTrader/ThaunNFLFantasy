@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T05:42:18+00:00",
+ "generado": "2026-12-09T02:42:52+00:00",
  "ligas": [
   {
    "league_id": 324737,
@@ -10,11 +10,11 @@
    "formato": "Classic Flex-DP",
    "record": {
     "victorias": 8,
-    "derrotas": 4,
+    "derrotas": 5,
     "empates": 0,
-    "pct": 0.6666667,
-    "formateado": "8-4",
-    "rank": 1
+    "pct": 0.61538464,
+    "formateado": "8-5",
+    "rank": 3
    },
    "total_roster": 18,
    "alertas": []
@@ -28,11 +28,11 @@
    "formato": "IDP",
    "record": {
     "victorias": 8,
-    "derrotas": 4,
+    "derrotas": 5,
     "empates": 0,
-    "pct": 0.6666667,
-    "formateado": "8-4",
-    "rank": 2
+    "pct": 0.61538464,
+    "formateado": "8-5",
+    "rank": 4
    },
    "total_roster": 44,
    "alertas": []
@@ -45,14 +45,14 @@
    "tipo": "Dynasty",
    "formato": "IDP",
    "record": {
-    "victorias": 6,
+    "victorias": 7,
     "derrotas": 6,
     "empates": 0,
-    "pct": 0.5,
-    "formateado": "6-6",
-    "rank": 8
+    "pct": 0.53846157,
+    "formateado": "7-6",
+    "rank": 6
    },
-   "total_roster": 45,
+   "total_roster": 44,
    "alertas": []
   },
   {
@@ -63,11 +63,11 @@
    "tipo": null,
    "formato": null,
    "record": {
-    "victorias": 7,
+    "victorias": 8,
     "derrotas": 5,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
+    "pct": 0.61538464,
+    "formateado": "8-5",
     "rank": 5
    },
    "total_roster": 45,
@@ -81,11 +81,11 @@
    "tipo": null,
    "formato": null,
    "record": {
-    "victorias": 7,
+    "victorias": 8,
     "derrotas": 5,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
+    "pct": 0.61538464,
+    "formateado": "8-5",
     "rank": 4
    },
    "total_roster": 45,
@@ -99,11 +99,11 @@
    "tipo": "Dynasty",
    "formato": "Classic",
    "record": {
-    "victorias": 2,
+    "victorias": 3,
     "derrotas": 10,
     "empates": 0,
-    "pct": 0.16666667,
-    "formateado": "2-10",
+    "pct": 0.23076923,
+    "formateado": "3-10",
     "rank": 12
    },
    "total_roster": 24,
@@ -118,10 +118,10 @@
    "formato": "IDP",
    "record": {
     "victorias": 8,
-    "derrotas": 4,
+    "derrotas": 5,
     "empates": 0,
-    "pct": 0.6666667,
-    "formateado": "8-4",
+    "pct": 0.61538464,
+    "formateado": "8-5",
     "rank": 3
    },
    "total_roster": 44,
@@ -136,11 +136,11 @@
    "formato": "SuperFlex",
    "record": {
     "victorias": 7,
-    "derrotas": 5,
+    "derrotas": 6,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
-    "rank": 4
+    "pct": 0.53846157,
+    "formateado": "7-6",
+    "rank": 5
    },
    "total_roster": 24,
    "alertas": []
@@ -154,11 +154,11 @@
    "formato": "IDP",
    "record": {
     "victorias": 7,
-    "derrotas": 5,
+    "derrotas": 6,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
-    "rank": 3
+    "pct": 0.53846157,
+    "formateado": "7-6",
+    "rank": 4
    },
    "total_roster": 42,
    "alertas": []
@@ -171,11 +171,11 @@
    "tipo": "Dynasty",
    "formato": "IDP",
    "record": {
-    "victorias": 10,
+    "victorias": 11,
     "derrotas": 2,
     "empates": 0,
-    "pct": 0.8333333,
-    "formateado": "10-2",
+    "pct": 0.84615386,
+    "formateado": "11-2",
     "rank": 1
    },
    "total_roster": 45,
@@ -189,11 +189,11 @@
    "tipo": "Dynasty",
    "formato": "Classic",
    "record": {
-    "victorias": 10,
+    "victorias": 11,
     "derrotas": 2,
     "empates": 0,
-    "pct": 0.8333333,
-    "formateado": "10-2",
+    "pct": 0.84615386,
+    "formateado": "11-2",
     "rank": 1
    },
    "total_roster": 23,
@@ -208,11 +208,11 @@
    "formato": "SuperFlex",
    "record": {
     "victorias": 7,
-    "derrotas": 5,
+    "derrotas": 6,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
-    "rank": 6
+    "pct": 0.53846157,
+    "formateado": "7-6",
+    "rank": 7
    },
    "total_roster": 24,
    "alertas": []
@@ -225,11 +225,11 @@
    "tipo": "Dynasty",
    "formato": "IDP",
    "record": {
-    "victorias": 10,
+    "victorias": 11,
     "derrotas": 2,
     "empates": 0,
-    "pct": 0.8333333,
-    "formateado": "10-2",
+    "pct": 0.84615386,
+    "formateado": "11-2",
     "rank": 2
    },
    "total_roster": 46,
@@ -244,11 +244,11 @@
    "formato": "IDP",
    "record": {
     "victorias": 7,
-    "derrotas": 5,
+    "derrotas": 6,
     "empates": 0,
-    "pct": 0.5833333,
-    "formateado": "7-5",
-    "rank": 4
+    "pct": 0.53846157,
+    "formateado": "7-6",
+    "rank": 5
    },
    "total_roster": 45,
    "alertas": []
@@ -262,11 +262,11 @@
    "formato": "IDP",
    "record": {
     "victorias": 9,
-    "derrotas": 3,
+    "derrotas": 4,
     "empates": 0,
-    "pct": 0.75,
-    "formateado": "9-3",
-    "rank": 3
+    "pct": 0.6923077,
+    "formateado": "9-4",
+    "rank": 4
    },
    "total_roster": 50,
    "alertas": []
@@ -280,11 +280,11 @@
    "formato": null,
    "record": {
     "victorias": 5,
-    "derrotas": 7,
+    "derrotas": 8,
     "empates": 0,
-    "pct": 0.41666666,
-    "formateado": "5-7",
-    "rank": 10
+    "pct": 0.3846154,
+    "formateado": "5-8",
+    "rank": 11
    },
    "total_roster": 16,
    "alertas": []
