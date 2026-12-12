@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T03:58:37+00:00",
+ "generado": "2026-12-12T03:50:26+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -8,8 +8,8 @@
    "equipo": "Alicante Buccaneers",
    "nota_general": {
     "letra": "B",
-    "valor": 7.06,
-    "n": 18
+    "valor": 6.94,
+    "n": 16
    },
    "posiciones": {
     "QB": {
@@ -22,21 +22,12 @@
        "nota_letra": "A",
        "fuente": "fantasy",
        "hueco": "START"
-      },
-      {
-       "nombre": "Matthew Stafford",
-       "equipo_nfl": "LAR",
-       "rank": "QB12",
-       "rank_ordinal": 12,
-       "nota_letra": "A",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
       }
      ],
      "nota": {
       "letra": "A",
       "valor": 9.0,
-      "n": 2
+      "n": 1
      }
     },
     "RB": {
@@ -57,7 +48,7 @@
        "rank_ordinal": 19,
        "nota_letra": "B",
        "fuente": "fantasy",
-       "hueco": "INJURED"
+       "hueco": "BENCH"
       },
       {
        "nombre": "Tyler Allgeier",
@@ -102,7 +93,7 @@
        "rank_ordinal": 42,
        "nota_letra": "D+",
        "fuente": "fantasy",
-       "hueco": "START"
+       "hueco": "BENCH"
       },
       {
        "nombre": "Jaylen Waddle",
@@ -156,31 +147,13 @@
        "rank_ordinal": 4,
        "nota_letra": "A+",
        "fuente": "fantasy",
-       "hueco": "INJURED"
+       "hueco": "START"
       }
      ],
      "nota": {
       "letra": "A+",
       "valor": 10.0,
       "n": 3
-     }
-    },
-    "S": {
-     "jugadores": [
-      {
-       "nombre": "Nick Emmanwori",
-       "equipo_nfl": "SEA",
-       "rank": "S24",
-       "rank_ordinal": 24,
-       "nota_letra": "B",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      }
-     ],
-     "nota": {
-      "letra": "B",
-      "valor": 7.0,
-      "n": 1
      }
     },
     "EDR": {
@@ -314,21 +287,12 @@
          "nota_letra": "B+",
          "fuente": "fantasy",
          "hueco": "START"
-        },
-        {
-         "nombre": "DJ Moore",
-         "equipo_nfl": "BUF",
-         "rank": "WR42",
-         "rank_ordinal": 42,
-         "nota_letra": "D+",
-         "fuente": "fantasy",
-         "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "C+",
-        "valor": 6.0,
-        "n": 2
+        "letra": "B+",
+        "valor": 8.0,
+        "n": 1
        }
       },
       "TE": {
@@ -341,12 +305,21 @@
          "nota_letra": "A+",
          "fuente": "fantasy",
          "hueco": "START"
+        },
+        {
+         "nombre": "Brock Bowers",
+         "equipo_nfl": "LV",
+         "rank": "TE4",
+         "rank_ordinal": 4,
+         "nota_letra": "A+",
+         "fuente": "fantasy",
+         "hueco": "START"
         }
        ],
        "nota": {
         "letra": "A+",
         "valor": 10.0,
-        "n": 1
+        "n": 2
        }
       },
       "EDR": {
@@ -406,32 +379,23 @@
      },
      "nota": {
       "letra": "B",
-      "valor": 6.78,
+      "valor": 7.44,
       "n": 9
      }
     },
     "BENCH": {
      "posiciones": {
-      "QB": {
-       "jugadores": [
-        {
-         "nombre": "Matthew Stafford",
-         "equipo_nfl": "LAR",
-         "rank": "QB12",
-         "rank_ordinal": 12,
-         "nota_letra": "A",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
-        }
-       ],
-       "nota": {
-        "letra": "A",
-        "valor": 9.0,
-        "n": 1
-       }
-      },
       "RB": {
        "jugadores": [
+        {
+         "nombre": "Bhayshul Tuten",
+         "equipo_nfl": "JAC",
+         "rank": "RB19",
+         "rank_ordinal": 19,
+         "nota_letra": "B",
+         "fuente": "fantasy",
+         "hueco": "BENCH"
+        },
         {
          "nombre": "Tyler Allgeier",
          "equipo_nfl": "ARI",
@@ -445,11 +409,20 @@
        "nota": {
         "letra": "B",
         "valor": 7.0,
-        "n": 1
+        "n": 2
        }
       },
       "WR": {
        "jugadores": [
+        {
+         "nombre": "DJ Moore",
+         "equipo_nfl": "BUF",
+         "rank": "WR42",
+         "rank_ordinal": 42,
+         "nota_letra": "D+",
+         "fuente": "fantasy",
+         "hueco": "BENCH"
+        },
         {
          "nombre": "Jaylen Waddle",
          "equipo_nfl": "DEN",
@@ -461,9 +434,9 @@
         }
        ],
        "nota": {
-        "letra": "D",
-        "valor": 3.0,
-        "n": 1
+        "letra": "D+",
+        "valor": 3.5,
+        "n": 2
        }
       },
       "TE": {
@@ -481,24 +454,6 @@
        "nota": {
         "letra": "A+",
         "valor": 10.0,
-        "n": 1
-       }
-      },
-      "S": {
-       "jugadores": [
-        {
-         "nombre": "Nick Emmanwori",
-         "equipo_nfl": "SEA",
-         "rank": "S24",
-         "rank_ordinal": 24,
-         "nota_letra": "B",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
-        }
-       ],
-       "nota": {
-        "letra": "B",
-        "valor": 7.0,
         "n": 1
        }
       },
@@ -540,8 +495,8 @@
       }
      },
      "nota": {
-      "letra": "B+",
-      "valor": 7.67,
+      "letra": "B",
+      "valor": 6.83,
       "n": 6
      }
     },
@@ -555,24 +510,6 @@
     },
     "INJURED": {
      "posiciones": {
-      "RB": {
-       "jugadores": [
-        {
-         "nombre": "Bhayshul Tuten",
-         "equipo_nfl": "JAC",
-         "rank": "RB19",
-         "rank_ordinal": 19,
-         "nota_letra": "B",
-         "fuente": "fantasy",
-         "hueco": "INJURED"
-        }
-       ],
-       "nota": {
-        "letra": "B",
-        "valor": 7.0,
-        "n": 1
-       }
-      },
       "WR": {
        "jugadores": [
         {
@@ -590,30 +527,12 @@
         "valor": 3.0,
         "n": 1
        }
-      },
-      "TE": {
-       "jugadores": [
-        {
-         "nombre": "Brock Bowers",
-         "equipo_nfl": "LV",
-         "rank": "TE4",
-         "rank_ordinal": 4,
-         "nota_letra": "A+",
-         "fuente": "fantasy",
-         "hueco": "INJURED"
-        }
-       ],
-       "nota": {
-        "letra": "A+",
-        "valor": 10.0,
-        "n": 1
-       }
       }
      },
      "nota": {
-      "letra": "B",
-      "valor": 6.67,
-      "n": 3
+      "letra": "D",
+      "valor": 3.0,
+      "n": 1
      }
     }
    }
@@ -624,7 +543,7 @@
    "equipo": "Alicante Buccaneers (IDP10)",
    "nota_general": {
     "letra": "C+",
-    "valor": 5.93,
+    "valor": 6.17,
     "n": 30
    },
    "posiciones": {
@@ -847,15 +766,6 @@
        "hueco": "START"
       },
       {
-       "nombre": "Matt Hibner",
-       "equipo_nfl": "BAL",
-       "rank": "TE58",
-       "rank_ordinal": 58,
-       "nota_letra": "E",
-       "fuente": "fantasy",
-       "hueco": "TAXI"
-      },
-      {
        "nombre": "Juwan Johnson",
        "equipo_nfl": "NO",
        "rank": "—",
@@ -881,12 +791,21 @@
        "nota_letra": "R",
        "fuente": null,
        "hueco": "INJURED"
+      },
+      {
+       "nombre": "Matt Hibner",
+       "equipo_nfl": "BAL",
+       "rank": "—",
+       "rank_ordinal": null,
+       "nota_letra": "R",
+       "fuente": null,
+       "hueco": "TAXI"
       }
      ],
      "nota": {
-      "letra": "D+",
-      "valor": 3.5,
-      "n": 2
+      "letra": "C+",
+      "valor": 6.0,
+      "n": 1
      }
     },
     "K": {
@@ -1009,6 +928,15 @@
     "EDR": {
      "jugadores": [
       {
+       "nombre": "Dallas Turner",
+       "equipo_nfl": "MIN",
+       "rank": "EDR13",
+       "rank_ordinal": 13,
+       "nota_letra": "B+",
+       "fuente": "fantasy",
+       "hueco": "START"
+      },
+      {
        "nombre": "Rueben Bain",
        "equipo_nfl": "TB",
        "rank": "EDR118",
@@ -1024,15 +952,6 @@
        "rank_ordinal": 121,
        "nota_letra": "F",
        "fuente": "fantasy",
-       "hueco": "START"
-      },
-      {
-       "nombre": "Dallas Turner",
-       "equipo_nfl": "MIN",
-       "rank": "—",
-       "rank_ordinal": null,
-       "nota_letra": "R",
-       "fuente": null,
        "hueco": "START"
       },
       {
@@ -1064,9 +983,9 @@
       }
      ],
      "nota": {
-      "letra": "F",
-      "valor": 0.0,
-      "n": 2
+      "letra": "D",
+      "valor": 2.67,
+      "n": 3
      }
     },
     "IL": {
@@ -1391,21 +1310,21 @@
       "EDR": {
        "jugadores": [
         {
+         "nombre": "Dallas Turner",
+         "equipo_nfl": "MIN",
+         "rank": "EDR13",
+         "rank_ordinal": 13,
+         "nota_letra": "B+",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
          "nombre": "Micah Parsons",
          "equipo_nfl": "GB",
          "rank": "EDR121",
          "rank_ordinal": 121,
          "nota_letra": "F",
          "fuente": "fantasy",
-         "hueco": "START"
-        },
-        {
-         "nombre": "Dallas Turner",
-         "equipo_nfl": "MIN",
-         "rank": "—",
-         "rank_ordinal": null,
-         "nota_letra": "R",
-         "fuente": null,
          "hueco": "START"
         },
         {
@@ -1419,9 +1338,9 @@
         }
        ],
        "nota": {
-        "letra": "F",
-        "valor": 0.0,
-        "n": 1
+        "letra": "D+",
+        "valor": 4.0,
+        "n": 2
        }
       },
       "LB": {
@@ -1490,8 +1409,8 @@
      },
      "nota": {
       "letra": "B",
-      "valor": 7.07,
-      "n": 15
+      "valor": 7.12,
+      "n": 16
      }
     },
     "BENCH": {
@@ -1789,17 +1708,17 @@
         {
          "nombre": "Matt Hibner",
          "equipo_nfl": "BAL",
-         "rank": "TE58",
-         "rank_ordinal": 58,
-         "nota_letra": "E",
-         "fuente": "fantasy",
+         "rank": "—",
+         "rank_ordinal": null,
+         "nota_letra": "R",
+         "fuente": null,
          "hueco": "TAXI"
         }
        ],
        "nota": {
-        "letra": "E",
-        "valor": 1.0,
-        "n": 1
+        "letra": null,
+        "valor": null,
+        "n": 0
        }
       },
       "IL": {
@@ -1822,9 +1741,9 @@
       }
      },
      "nota": {
-      "letra": "E",
-      "valor": 0.5,
-      "n": 2
+      "letra": "F",
+      "valor": 0.0,
+      "n": 1
      }
     },
     "INJURED": {
@@ -8480,7 +8399,7 @@
    "equipo": "Alicante Buccaneers (IDP17)",
    "nota_general": {
     "letra": "B",
-    "valor": 7.27,
+    "valor": 7.3,
     "n": 30
    },
    "posiciones": {
@@ -8867,10 +8786,10 @@
       {
        "nombre": "Dallas Turner",
        "equipo_nfl": "MIN",
-       "rank": "—",
-       "rank_ordinal": null,
-       "nota_letra": "R",
-       "fuente": null,
+       "rank": "EDR13",
+       "rank_ordinal": 13,
+       "nota_letra": "B+",
+       "fuente": "fantasy",
        "hueco": "START"
       },
       {
@@ -8894,8 +8813,8 @@
      ],
      "nota": {
       "letra": "A",
-      "valor": 9.0,
-      "n": 2
+      "valor": 8.67,
+      "n": 3
      }
     },
     "IL": {
@@ -8955,15 +8874,6 @@
        "hueco": "START"
       },
       {
-       "nombre": "Quay Walker",
-       "equipo_nfl": "LV",
-       "rank": "LB21",
-       "rank_ordinal": 21,
-       "nota_letra": "B",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
        "nombre": "Byron Young",
        "equipo_nfl": "LAR",
        "rank": "—",
@@ -8991,6 +8901,15 @@
        "hueco": "BENCH"
       },
       {
+       "nombre": "Quay Walker",
+       "equipo_nfl": "LV",
+       "rank": "—",
+       "rank_ordinal": null,
+       "nota_letra": "R",
+       "fuente": null,
+       "hueco": "BENCH"
+      },
+      {
        "nombre": "Rueben Bain",
        "equipo_nfl": "TB",
        "rank": "—",
@@ -9002,8 +8921,8 @@
      ],
      "nota": {
       "letra": "B+",
-      "valor": 7.75,
-      "n": 4
+      "valor": 8.0,
+      "n": 3
      }
     }
    },
@@ -9213,10 +9132,10 @@
         {
          "nombre": "Dallas Turner",
          "equipo_nfl": "MIN",
-         "rank": "—",
-         "rank_ordinal": null,
-         "nota_letra": "R",
-         "fuente": null,
+         "rank": "EDR13",
+         "rank_ordinal": 13,
+         "nota_letra": "B+",
+         "fuente": "fantasy",
          "hueco": "START"
         },
         {
@@ -9231,8 +9150,8 @@
        ],
        "nota": {
         "letra": "A",
-        "valor": 9.0,
-        "n": 1
+        "valor": 8.5,
+        "n": 2
        }
       },
       "LB": {
@@ -9301,8 +9220,8 @@
      },
      "nota": {
       "letra": "B+",
-      "valor": 8.47,
-      "n": 15
+      "valor": 8.44,
+      "n": 16
      }
     },
     "BENCH": {
@@ -9517,17 +9436,17 @@
          "hueco": "BENCH"
         },
         {
-         "nombre": "Quay Walker",
-         "equipo_nfl": "LV",
-         "rank": "LB21",
-         "rank_ordinal": 21,
-         "nota_letra": "B",
-         "fuente": "fantasy",
+         "nombre": "Mike Green",
+         "equipo_nfl": "BAL",
+         "rank": "—",
+         "rank_ordinal": null,
+         "nota_letra": "R",
+         "fuente": null,
          "hueco": "BENCH"
         },
         {
-         "nombre": "Mike Green",
-         "equipo_nfl": "BAL",
+         "nombre": "Quay Walker",
+         "equipo_nfl": "LV",
          "rank": "—",
          "rank_ordinal": null,
          "nota_letra": "R",
@@ -9537,15 +9456,15 @@
        ],
        "nota": {
         "letra": "B+",
-        "valor": 7.5,
-        "n": 2
+        "valor": 8.0,
+        "n": 1
        }
       }
      },
      "nota": {
       "letra": "C+",
-      "valor": 6.36,
-      "n": 14
+      "valor": 6.31,
+      "n": 13
      }
     },
     "TAXI": {
@@ -14828,7 +14747,7 @@
    "equipo": "Alicante Buccaneers (IDP22)",
    "nota_general": {
     "letra": "C+",
-    "valor": 6.03,
+    "valor": 6.23,
     "n": 30
    },
    "posiciones": {
@@ -15161,10 +15080,10 @@
       {
        "nombre": "Mansoor Delane",
        "equipo_nfl": "KC",
-       "rank": "CB54",
-       "rank_ordinal": 54,
-       "nota_letra": "E+",
-       "fuente": "fantasy",
+       "rank": "—",
+       "rank_ordinal": null,
+       "nota_letra": "R",
+       "fuente": null,
        "hueco": "START"
       },
       {
@@ -15178,9 +15097,9 @@
       }
      ],
      "nota": {
-      "letra": "E+",
-      "valor": 2.0,
-      "n": 1
+      "letra": null,
+      "valor": null,
+      "n": 0
      }
     },
     "S": {
@@ -15240,6 +15159,15 @@
     "EDR": {
      "jugadores": [
       {
+       "nombre": "Dallas Turner",
+       "equipo_nfl": "MIN",
+       "rank": "EDR13",
+       "rank_ordinal": 13,
+       "nota_letra": "B+",
+       "fuente": "fantasy",
+       "hueco": "START"
+      },
+      {
        "nombre": "Travon Walker",
        "equipo_nfl": "JAC",
        "rank": "EDR37",
@@ -15247,15 +15175,6 @@
        "nota_letra": "D+",
        "fuente": "fantasy",
        "hueco": "BENCH"
-      },
-      {
-       "nombre": "Dallas Turner",
-       "equipo_nfl": "MIN",
-       "rank": "—",
-       "rank_ordinal": null,
-       "nota_letra": "R",
-       "fuente": null,
-       "hueco": "START"
       },
       {
        "nombre": "DJ Wonnum",
@@ -15295,9 +15214,9 @@
       }
      ],
      "nota": {
-      "letra": "D+",
-      "valor": 4.0,
-      "n": 1
+      "letra": "C+",
+      "valor": 6.0,
+      "n": 2
      }
     },
     "IL": {
@@ -15579,17 +15498,17 @@
         {
          "nombre": "Mansoor Delane",
          "equipo_nfl": "KC",
-         "rank": "CB54",
-         "rank_ordinal": 54,
-         "nota_letra": "E+",
-         "fuente": "fantasy",
+         "rank": "—",
+         "rank_ordinal": null,
+         "nota_letra": "R",
+         "fuente": null,
          "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "E+",
-        "valor": 2.0,
-        "n": 1
+        "letra": null,
+        "valor": null,
+        "n": 0
        }
       },
       "S": {
@@ -15633,10 +15552,10 @@
         {
          "nombre": "Dallas Turner",
          "equipo_nfl": "MIN",
-         "rank": "—",
-         "rank_ordinal": null,
-         "nota_letra": "R",
-         "fuente": null,
+         "rank": "EDR13",
+         "rank_ordinal": 13,
+         "nota_letra": "B+",
+         "fuente": "fantasy",
          "hueco": "START"
         },
         {
@@ -15659,9 +15578,9 @@
         }
        ],
        "nota": {
-        "letra": null,
-        "valor": null,
-        "n": 0
+        "letra": "B+",
+        "valor": 8.0,
+        "n": 1
        }
       },
       "LB": {
@@ -15721,7 +15640,7 @@
      },
      "nota": {
       "letra": "B+",
-      "valor": 7.65,
+      "valor": 8.0,
       "n": 17
      }
     },
