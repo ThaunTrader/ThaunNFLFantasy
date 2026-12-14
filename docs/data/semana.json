@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T17:54:09+00:00",
+ "generado": "2026-12-14T08:00:10+00:00",
  "season": 2026,
  "semana": 14,
  "ligas": [
@@ -13,11 +13,11 @@
     "rival_record": "5-8",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 52.3,
+    "mis_puntos": 176.85,
+    "puntos_rival": 129.9,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.36312374,
+    "win_prob": 0.9237736,
     "decidido": null
    }
   },
@@ -31,11 +31,11 @@
     "rival_record": "7-6",
     "local": false,
     "jugado": false,
-    "mis_puntos": 20.5,
-    "puntos_rival": 16.0,
+    "mis_puntos": 308.90002,
+    "puntos_rival": 231.44,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.35687268,
+    "win_prob": 0.9993349,
     "decidido": null
    }
   },
@@ -49,11 +49,11 @@
     "rival_record": "7-6",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 16.5,
+    "mis_puntos": 268.99,
+    "puntos_rival": 208.99998,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.36074457,
+    "win_prob": 0.9282649,
     "decidido": null
    }
   },
@@ -67,9 +67,12 @@
     "rival_record": "5-8",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 275.06,
+    "puntos_rival": 310.91998,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.0,
+    "decidido": "LOSE"
    }
   },
   {
@@ -82,11 +85,11 @@
     "rival_record": "8-5",
     "local": true,
     "jugado": false,
-    "mis_puntos": 13.5,
-    "puntos_rival": 13.8,
+    "mis_puntos": 312.94,
+    "puntos_rival": 260.24002,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.4511645,
+    "win_prob": 0.99695027,
     "decidido": null
    }
   },
@@ -100,11 +103,11 @@
     "rival_record": "6-7",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 33.05,
+    "mis_puntos": 167.29999,
+    "puntos_rival": 146.68,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.4630916,
+    "win_prob": 0.8211441,
     "decidido": null
    }
   },
@@ -118,11 +121,11 @@
     "rival_record": "7-6",
     "local": true,
     "jugado": false,
-    "mis_puntos": 9.5,
-    "puntos_rival": 47.52,
+    "mis_puntos": 239.20998,
+    "puntos_rival": 198.1,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.54251033,
+    "win_prob": 0.9998808,
     "decidido": null
    }
   },
@@ -136,12 +139,12 @@
     "rival_record": "9-4",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 9.5,
+    "mis_puntos": 166.37,
+    "puntos_rival": 188.41,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.552251,
-    "decidido": null
+    "win_prob": 0.0,
+    "decidido": "LOSE"
    }
   },
   {
@@ -154,12 +157,12 @@
     "rival_record": "6-7",
     "local": false,
     "jugado": false,
-    "mis_puntos": 7.0,
-    "puntos_rival": 62.0,
+    "mis_puntos": 246.28001,
+    "puntos_rival": 330.72,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.2760108,
-    "decidido": null
+    "win_prob": 0.0,
+    "decidido": "LOSE"
    }
   },
   {
@@ -172,11 +175,11 @@
     "rival_record": "6-7",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 16.0,
+    "mis_puntos": 334.47998,
+    "puntos_rival": 320.96,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.30610093,
+    "win_prob": 0.43532598,
     "decidido": null
    }
   },
@@ -190,12 +193,12 @@
     "rival_record": "3-10",
     "local": true,
     "jugado": false,
-    "mis_puntos": 15.36,
-    "puntos_rival": 13.51,
+    "mis_puntos": 124.049995,
+    "puntos_rival": 118.209984,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.67892045,
-    "decidido": null
+    "win_prob": 1.0,
+    "decidido": "WIN"
    }
   },
   {
@@ -208,9 +211,12 @@
     "rival_record": "5-8",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 156.04001,
+    "puntos_rival": 144.94,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.49869776,
+    "decidido": null
    }
   },
   {
@@ -223,11 +229,11 @@
     "rival_record": "5-8",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 108.21,
+    "mis_puntos": 314.09003,
+    "puntos_rival": 272.09,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.43442893,
+    "win_prob": 0.94291604,
     "decidido": null
    }
   },
@@ -241,11 +247,11 @@
     "rival_record": "6-7",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 13.3,
+    "mis_puntos": 341.12,
+    "puntos_rival": 206.44002,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.5256164,
+    "win_prob": 0.99,
     "decidido": null
    }
   },
@@ -259,11 +265,11 @@
     "rival_record": "7-6",
     "local": false,
     "jugado": false,
-    "mis_puntos": 14.0,
-    "puntos_rival": 39.5,
+    "mis_puntos": 314.04,
+    "puntos_rival": 174.28,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.35225865,
+    "win_prob": 0.99,
     "decidido": null
    }
   },
@@ -277,11 +283,11 @@
     "rival_record": "8-5",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": 7.0,
+    "mis_puntos": 106.4,
+    "puntos_rival": 67.15,
     "resultado": null,
     "en_juego": true,
-    "win_prob": 0.40984508,
+    "win_prob": 0.9994023,
     "decidido": null
    }
   }
