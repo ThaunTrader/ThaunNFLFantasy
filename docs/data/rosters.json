@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T02:14:47+00:00",
+ "generado": "2026-12-15T08:05:59+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -4473,7 +4473,7 @@
    "equipo": "Alicante Buccaneers",
    "nota_general": {
     "letra": "B",
-    "valor": 7.14,
+    "valor": 7.07,
     "n": 29
    },
    "posiciones": {
@@ -4606,15 +4606,6 @@
        "hueco": "BENCH"
       },
       {
-       "nombre": "Josh Downs",
-       "equipo_nfl": "KC",
-       "rank": "WR36",
-       "rank_ordinal": 36,
-       "nota_letra": "C",
-       "fuente": "fantasy",
-       "hueco": "BENCH"
-      },
-      {
        "nombre": "DeMario Douglas",
        "equipo_nfl": "NE",
        "rank": "WR41",
@@ -4622,6 +4613,15 @@
        "nota_letra": "D+",
        "fuente": "fantasy",
        "hueco": "BENCH"
+      },
+      {
+       "nombre": "DJ Moore",
+       "equipo_nfl": "BUF",
+       "rank": "WR43",
+       "rank_ordinal": 43,
+       "nota_letra": "D",
+       "fuente": "fantasy",
+       "hueco": "START"
       },
       {
        "nombre": "Emeka Egbuka",
@@ -4633,13 +4633,13 @@
        "hueco": "START"
       },
       {
-       "nombre": "DJ Moore",
-       "equipo_nfl": "BUF",
+       "nombre": "Josh Downs",
+       "equipo_nfl": "KC",
        "rank": "—",
        "rank_ordinal": null,
        "nota_letra": "R",
        "fuente": null,
-       "hueco": "START"
+       "hueco": "BENCH"
       },
       {
        "nombre": "Ja'Kobi Lane",
@@ -4661,8 +4661,8 @@
       }
      ],
      "nota": {
-      "letra": "C",
-      "valor": 4.8,
+      "letra": "D+",
+      "valor": 4.4,
       "n": 5
      }
     },
@@ -5096,6 +5096,15 @@
          "hueco": "START"
         },
         {
+         "nombre": "DJ Moore",
+         "equipo_nfl": "BUF",
+         "rank": "WR43",
+         "rank_ordinal": 43,
+         "nota_letra": "D",
+         "fuente": "fantasy",
+         "hueco": "START"
+        },
+        {
          "nombre": "Emeka Egbuka",
          "equipo_nfl": "TB",
          "rank": "WR46",
@@ -5103,21 +5112,12 @@
          "nota_letra": "D",
          "fuente": "fantasy",
          "hueco": "START"
-        },
-        {
-         "nombre": "DJ Moore",
-         "equipo_nfl": "BUF",
-         "rank": "—",
-         "rank_ordinal": null,
-         "nota_letra": "R",
-         "fuente": null,
-         "hueco": "START"
         }
        ],
        "nota": {
-        "letra": "C",
-        "valor": 4.5,
-        "n": 2
+        "letra": "D+",
+        "valor": 4.0,
+        "n": 3
        }
       },
       "TE": {
@@ -5303,8 +5303,8 @@
      },
      "nota": {
       "letra": "B",
-      "valor": 7.38,
-      "n": 16
+      "valor": 7.12,
+      "n": 17
      }
     },
     "BENCH": {
@@ -5375,21 +5375,21 @@
          "hueco": "BENCH"
         },
         {
-         "nombre": "Josh Downs",
-         "equipo_nfl": "KC",
-         "rank": "WR36",
-         "rank_ordinal": 36,
-         "nota_letra": "C",
-         "fuente": "fantasy",
-         "hueco": "BENCH"
-        },
-        {
          "nombre": "DeMario Douglas",
          "equipo_nfl": "NE",
          "rank": "WR41",
          "rank_ordinal": 41,
          "nota_letra": "D+",
          "fuente": "fantasy",
+         "hueco": "BENCH"
+        },
+        {
+         "nombre": "Josh Downs",
+         "equipo_nfl": "KC",
+         "rank": "—",
+         "rank_ordinal": null,
+         "nota_letra": "R",
+         "fuente": null,
          "hueco": "BENCH"
         },
         {
@@ -5405,7 +5405,7 @@
        "nota": {
         "letra": "C",
         "valor": 5.0,
-        "n": 3
+        "n": 2
        }
       },
       "TE": {
@@ -5573,8 +5573,8 @@
      },
      "nota": {
       "letra": "B",
-      "valor": 6.92,
-      "n": 12
+      "valor": 7.09,
+      "n": 11
      }
     },
     "TAXI": {
@@ -13572,7 +13572,7 @@
    "equipo": "Alicante Buccaneers (IDP21)",
    "nota_general": {
     "letra": "C+",
-    "valor": 6.2,
+    "valor": 6.33,
     "n": 30
    },
    "posiciones": {
@@ -13768,15 +13768,6 @@
        "hueco": "BENCH"
       },
       {
-       "nombre": "Chris Bell",
-       "equipo_nfl": "MIA",
-       "rank": "WR116",
-       "rank_ordinal": 116,
-       "nota_letra": "F",
-       "fuente": "fantasy",
-       "hueco": "TAXI"
-      },
-      {
        "nombre": "Jordan Addison",
        "equipo_nfl": "MIN",
        "rank": "—",
@@ -13793,12 +13784,21 @@
        "nota_letra": "R",
        "fuente": null,
        "hueco": "INJURED"
+      },
+      {
+       "nombre": "Chris Bell",
+       "equipo_nfl": "MIA",
+       "rank": "—",
+       "rank_ordinal": null,
+       "nota_letra": "R",
+       "fuente": null,
+       "hueco": "TAXI"
       }
      ],
      "nota": {
-      "letra": "D",
-      "valor": 3.0,
-      "n": 7
+      "letra": "D+",
+      "valor": 3.5,
+      "n": 6
      }
     },
     "TE": {
@@ -14013,10 +14013,10 @@
       {
        "nombre": "Jordan Davis",
        "equipo_nfl": "JAC",
-       "rank": "—",
-       "rank_ordinal": null,
-       "nota_letra": "R",
-       "fuente": null,
+       "rank": "IL42",
+       "rank_ordinal": 42,
+       "nota_letra": "D+",
+       "fuente": "fantasy",
        "hueco": "START"
       },
       {
@@ -14030,9 +14030,9 @@
       }
      ],
      "nota": {
-      "letra": null,
-      "valor": null,
-      "n": 0
+      "letra": "D+",
+      "valor": 4.0,
+      "n": 1
      }
     },
     "LB": {
@@ -14386,24 +14386,24 @@
         {
          "nombre": "Jordan Davis",
          "equipo_nfl": "JAC",
-         "rank": "—",
-         "rank_ordinal": null,
-         "nota_letra": "R",
-         "fuente": null,
+         "rank": "IL42",
+         "rank_ordinal": 42,
+         "nota_letra": "D+",
+         "fuente": "fantasy",
          "hueco": "START"
         }
        ],
        "nota": {
-        "letra": null,
-        "valor": null,
-        "n": 0
+        "letra": "D+",
+        "valor": 4.0,
+        "n": 1
        }
       }
      },
      "nota": {
       "letra": "B",
-      "valor": 7.25,
-      "n": 16
+      "valor": 7.06,
+      "n": 17
      }
     },
     "BENCH": {
@@ -14692,17 +14692,17 @@
         {
          "nombre": "Chris Bell",
          "equipo_nfl": "MIA",
-         "rank": "WR116",
-         "rank_ordinal": 116,
-         "nota_letra": "F",
-         "fuente": "fantasy",
+         "rank": "—",
+         "rank_ordinal": null,
+         "nota_letra": "R",
+         "fuente": null,
          "hueco": "TAXI"
         }
        ],
        "nota": {
-        "letra": "F",
-        "valor": 0.0,
-        "n": 1
+        "letra": null,
+        "valor": null,
+        "n": 0
        }
       },
       "IL": {
@@ -14725,9 +14725,9 @@
       }
      },
      "nota": {
-      "letra": "E",
-      "valor": 1.0,
-      "n": 2
+      "letra": "E+",
+      "valor": 2.0,
+      "n": 1
      }
     },
     "INJURED": {
