@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:53:15+00:00",
+ "generado": "2026-12-16T20:05:07+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -15183,7 +15183,7 @@
        "rank_ordinal": 18,
        "nota_letra": "B+",
        "fuente": "fantasy",
-       "hueco": "START"
+       "hueco": "BENCH"
       },
       {
        "nombre": "Travon Walker",
@@ -15192,7 +15192,7 @@
        "rank_ordinal": 26,
        "nota_letra": "C+",
        "fuente": "fantasy",
-       "hueco": "BENCH"
+       "hueco": "START"
       },
       {
        "nombre": "Dallas Turner",
@@ -15568,11 +15568,11 @@
       "EDR": {
        "jugadores": [
         {
-         "nombre": "DJ Wonnum",
-         "equipo_nfl": "DET",
-         "rank": "EDR18",
-         "rank_ordinal": 18,
-         "nota_letra": "B+",
+         "nombre": "Travon Walker",
+         "equipo_nfl": "JAC",
+         "rank": "EDR26",
+         "rank_ordinal": 26,
+         "nota_letra": "C+",
          "fuente": "fantasy",
          "hueco": "START"
         },
@@ -15596,8 +15596,8 @@
         }
        ],
        "nota": {
-        "letra": "B+",
-        "valor": 8.0,
+        "letra": "C+",
+        "valor": 6.0,
         "n": 1
        }
       },
@@ -15658,7 +15658,7 @@
      },
      "nota": {
       "letra": "B+",
-      "valor": 8.29,
+      "valor": 8.18,
       "n": 17
      }
     },
@@ -15856,11 +15856,11 @@
       "EDR": {
        "jugadores": [
         {
-         "nombre": "Travon Walker",
-         "equipo_nfl": "JAC",
-         "rank": "EDR26",
-         "rank_ordinal": 26,
-         "nota_letra": "C+",
+         "nombre": "DJ Wonnum",
+         "equipo_nfl": "DET",
+         "rank": "EDR18",
+         "rank_ordinal": 18,
+         "nota_letra": "B+",
          "fuente": "fantasy",
          "hueco": "BENCH"
         },
@@ -15884,8 +15884,8 @@
         }
        ],
        "nota": {
-        "letra": "C+",
-        "valor": 6.0,
+        "letra": "B+",
+        "valor": 8.0,
         "n": 1
        }
       },
@@ -15955,7 +15955,7 @@
      },
      "nota": {
       "letra": "C",
-      "valor": 5.27,
+      "valor": 5.45,
       "n": 11
      }
     },
