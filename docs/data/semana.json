@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T01:17:07+00:00",
+ "generado": "2026-12-18T06:41:27+00:00",
  "season": 2026,
  "semana": 15,
  "ligas": [
@@ -19,9 +19,12 @@
     "rival_record": "7-7",
     "local": true,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 16.6,
+    "puntos_rival": 11.5,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.5248593,
+    "decidido": null
    }
   },
   {
@@ -35,8 +38,11 @@
     "local": false,
     "jugado": false,
     "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "puntos_rival": 12.0,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.6529146,
+    "decidido": null
    }
   },
   {
@@ -50,8 +56,11 @@
     "local": false,
     "jugado": false,
     "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "puntos_rival": 7.0,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.5104097,
+    "decidido": null
    }
   },
   {
@@ -79,9 +88,12 @@
     "rival_record": "5-9",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 5.1800003,
+    "puntos_rival": 11.5,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.47449714,
+    "decidido": null
    }
   },
   {
@@ -94,9 +106,12 @@
     "rival_record": "9-5",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 20.08,
+    "puntos_rival": 17.8,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.32687545,
+    "decidido": null
    }
   },
   {
@@ -140,8 +155,11 @@
     "local": true,
     "jugado": false,
     "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "puntos_rival": 68.9,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.6501414,
+    "decidido": null
    }
   },
   {
@@ -154,9 +172,12 @@
     "rival_record": "9-5",
     "local": false,
     "jugado": false,
-    "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "mis_puntos": 3.3000002,
+    "puntos_rival": 29.3,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.34755045,
+    "decidido": null
    }
   },
   {
@@ -170,8 +191,11 @@
     "local": true,
     "jugado": false,
     "mis_puntos": null,
-    "puntos_rival": null,
-    "resultado": null
+    "puntos_rival": 32.2,
+    "resultado": null,
+    "en_juego": true,
+    "win_prob": 0.46959382,
+    "decidido": null
    }
   },
   {
