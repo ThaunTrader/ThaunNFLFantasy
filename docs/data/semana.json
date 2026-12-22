@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T01:30:38+00:00",
+ "generado": "2026-12-22T09:00:22+00:00",
  "season": 2026,
  "semana": 15,
  "ligas": [
@@ -18,13 +18,10 @@
     "rival": "Aranjuez Kingfishers",
     "rival_record": "7-7",
     "local": true,
-    "jugado": false,
-    "mis_puntos": 304.58,
-    "puntos_rival": 236.75998,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.99999994,
-    "decidido": null
+    "jugado": true,
+    "mis_puntos": 306.58,
+    "puntos_rival": 258.72,
+    "resultado": "WIN"
    }
   },
   {
@@ -36,13 +33,10 @@
     "rival": "Shattered star",
     "rival_record": "8-6",
     "local": false,
-    "jugado": false,
-    "mis_puntos": 286.34,
+    "jugado": true,
+    "mis_puntos": 301.84,
     "puntos_rival": 308.78,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.029969616,
-    "decidido": null
+    "resultado": "LOSE"
    }
   },
   {
@@ -54,13 +48,10 @@
     "rival": "Los Tigres De Arroyo",
     "rival_record": "9-5",
     "local": false,
-    "jugado": false,
-    "mis_puntos": 253.17998,
-    "puntos_rival": 240.35999,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "jugado": true,
+    "mis_puntos": 259.77997,
+    "puntos_rival": 241.35999,
+    "resultado": "WIN"
    }
   },
   {
@@ -72,13 +63,10 @@
     "rival": "Catoira Towers",
     "rival_record": "7-7",
     "local": true,
-    "jugado": false,
-    "mis_puntos": 282.38,
-    "puntos_rival": 275.08002,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "jugado": true,
+    "mis_puntos": 299.38,
+    "puntos_rival": 290.52002,
+    "resultado": "WIN"
    }
   },
   {
@@ -90,13 +78,10 @@
     "rival": "Zaragoza Lions",
     "rival_record": "5-9",
     "local": false,
-    "jugado": false,
-    "mis_puntos": 171.86002,
+    "jugado": true,
+    "mis_puntos": 175.16,
     "puntos_rival": 184.91,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.42418602,
-    "decidido": null
+    "resultado": "LOSE"
    }
   },
   {
@@ -108,13 +93,10 @@
     "rival": "AriSoma Saguaro🌵(🏆🏆)",
     "rival_record": "9-5",
     "local": false,
-    "jugado": false,
-    "mis_puntos": 232.85999,
-    "puntos_rival": 315.12,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 2.8855405e-09,
-    "decidido": null
+    "jugado": true,
+    "mis_puntos": 266.4,
+    "puntos_rival": 345.94,
+    "resultado": "LOSE"
    }
   },
   {
@@ -156,13 +138,10 @@
     "rival": "Hinojos Nepres 🏴‍☠️",
     "rival_record": "7-7",
     "local": true,
-    "jugado": false,
-    "mis_puntos": 429.3,
-    "puntos_rival": 324.90997,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.9999261,
-    "decidido": null
+    "jugado": true,
+    "mis_puntos": 454.62,
+    "puntos_rival": 358.15997,
+    "resultado": "WIN"
    }
   },
   {
@@ -174,13 +153,10 @@
     "rival": "Pontevedra Candorcas",
     "rival_record": "9-5",
     "local": false,
-    "jugado": false,
+    "jugado": true,
     "mis_puntos": 297.48,
     "puntos_rival": 307.77997,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.0,
-    "decidido": "LOSE"
+    "resultado": "LOSE"
    }
   },
   {
@@ -192,13 +168,10 @@
     "rival": "Plencia Blitzers",
     "rival_record": "10-4",
     "local": true,
-    "jugado": false,
-    "mis_puntos": 290.53998,
-    "puntos_rival": 260.71997,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.9,
-    "decidido": null
+    "jugado": true,
+    "mis_puntos": 329.53998,
+    "puntos_rival": 286.31998,
+    "resultado": "WIN"
    }
   },
   {
