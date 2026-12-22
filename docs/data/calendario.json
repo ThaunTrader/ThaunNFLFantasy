@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:37:45+00:00",
+ "generado": "2026-12-22T17:20:48+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -142,10 +142,20 @@
      "rival_record": "5-9",
      "local": true,
      "jugado": true,
-     "mis_puntos": 176.85,
+     "mis_puntos": 178.85,
      "puntos_rival": 143.85,
      "resultado": "WIN",
      "semana": 14
+    },
+    {
+     "rival": "Gasteiz Lions",
+     "rival_record": "8-6",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -289,8 +299,8 @@
      "rival_record": "7-7",
      "local": false,
      "jugado": true,
-     "mis_puntos": 329.4,
-     "puntos_rival": 285.06,
+     "mis_puntos": 330.4,
+     "puntos_rival": 286.56,
      "resultado": "WIN",
      "semana": 14
     },
@@ -298,11 +308,21 @@
      "rival": "Aranjuez Kingfishers",
      "rival_record": "7-7",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 306.58,
+     "puntos_rival": 258.72,
+     "resultado": "WIN",
+     "semana": 15
+    },
+    {
+     "rival": "Abaddon",
+     "rival_record": "9-5",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 15
+     "semana": 16
     }
    ]
   },
@@ -446,8 +466,8 @@
      "rival_record": "7-7",
      "local": true,
      "jugado": true,
-     "mis_puntos": 269.49,
-     "puntos_rival": 231.4,
+     "mis_puntos": 271.49,
+     "puntos_rival": 230.9,
      "resultado": "WIN",
      "semana": 14
     },
@@ -455,10 +475,10 @@
      "rival": "Shattered star",
      "rival_record": "8-6",
      "local": false,
-     "jugado": false,
-     "mis_puntos": null,
-     "puntos_rival": null,
-     "resultado": null,
+     "jugado": true,
+     "mis_puntos": 301.84,
+     "puntos_rival": 308.78,
+     "resultado": "LOSE",
      "semana": 15
     }
    ]
@@ -603,7 +623,7 @@
      "rival_record": "6-8",
      "local": true,
      "jugado": true,
-     "mis_puntos": 274.56,
+     "mis_puntos": 273.06,
      "puntos_rival": 313.92,
      "resultado": "LOSE",
      "semana": 14
@@ -612,11 +632,21 @@
      "rival": "Los Tigres De Arroyo",
      "rival_record": "9-5",
      "local": false,
+     "jugado": true,
+     "mis_puntos": 259.78,
+     "puntos_rival": 241.36,
+     "resultado": "WIN",
+     "semana": 15
+    },
+    {
+     "rival": "Galliciense Regnum",
+     "rival_record": "11-3",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 15
+     "semana": 16
     }
    ]
   },
@@ -761,7 +791,7 @@
      "local": true,
      "jugado": true,
      "mis_puntos": 331.84,
-     "puntos_rival": 275.64,
+     "puntos_rival": 279.14,
      "resultado": "WIN",
      "semana": 14
     },
@@ -769,11 +799,21 @@
      "rival": "Catoira Towers",
      "rival_record": "7-7",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 299.38,
+     "puntos_rival": 290.52,
+     "resultado": "WIN",
+     "semana": 15
+    },
+    {
+     "rival": "Ontinyent Ravens",
+     "rival_record": "10-4",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 15
+     "semana": 16
     }
    ]
   },
@@ -917,8 +957,8 @@
      "rival_record": "6-8",
      "local": false,
      "jugado": true,
-     "mis_puntos": 166.8,
-     "puntos_rival": 154.68,
+     "mis_puntos": 166.3,
+     "puntos_rival": 155.68,
      "resultado": "WIN",
      "semana": 14
     },
@@ -926,10 +966,10 @@
      "rival": "Zaragoza Lions",
      "rival_record": "5-9",
      "local": false,
-     "jugado": false,
-     "mis_puntos": null,
-     "puntos_rival": null,
-     "resultado": null,
+     "jugado": true,
+     "mis_puntos": 175.16,
+     "puntos_rival": 184.91,
+     "resultado": "LOSE",
      "semana": 15
     }
    ]
@@ -1075,7 +1115,7 @@
      "local": true,
      "jugado": true,
      "mis_puntos": 245.91,
-     "puntos_rival": 212.8,
+     "puntos_rival": 214.8,
      "resultado": "WIN",
      "semana": 14
     },
@@ -1083,10 +1123,10 @@
      "rival": "AriSoma Saguaro🌵(🏆🏆)",
      "rival_record": "9-5",
      "local": false,
-     "jugado": false,
-     "mis_puntos": null,
-     "puntos_rival": null,
-     "resultado": null,
+     "jugado": true,
+     "mis_puntos": 266.4,
+     "puntos_rival": 345.94,
+     "resultado": "LOSE",
      "semana": 15
     }
    ]
@@ -1231,10 +1271,20 @@
      "rival_record": "10-4",
      "local": false,
      "jugado": true,
-     "mis_puntos": 166.37,
+     "mis_puntos": 165.87,
      "puntos_rival": 189.41,
      "resultado": "LOSE",
      "semana": 14
+    },
+    {
+     "rival": "J8hnnie Eagles",
+     "rival_record": "4-10",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -1378,10 +1428,20 @@
      "rival_record": "7-7",
      "local": false,
      "jugado": true,
-     "mis_puntos": 252.08,
+     "mis_puntos": 251.08,
      "puntos_rival": 356.72,
      "resultado": "LOSE",
      "semana": 14
+    },
+    {
+     "rival": "Burgos’ Penguins",
+     "rival_record": "6-8",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -1525,10 +1585,20 @@
      "rival_record": "6-8",
      "local": false,
      "jugado": true,
-     "mis_puntos": 333.48,
-     "puntos_rival": 331.36,
+     "mis_puntos": 335.48,
+     "puntos_rival": 333.86,
      "resultado": "WIN",
      "semana": 14
+    },
+    {
+     "rival": "Gaelhawk",
+     "rival_record": "7-7",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -1676,6 +1746,16 @@
      "puntos_rival": 118.21,
      "resultado": "WIN",
      "semana": 14
+    },
+    {
+     "rival": "Wiwiwis",
+     "rival_record": "8-6",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -1819,10 +1899,20 @@
      "rival_record": "6-8",
      "local": false,
      "jugado": true,
-     "mis_puntos": 155.54,
+     "mis_puntos": 154.54,
      "puntos_rival": 157.92,
      "resultado": "LOSE",
      "semana": 14
+    },
+    {
+     "rival": "Iruña KC",
+     "rival_record": "4-10",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   },
@@ -1967,7 +2057,7 @@
      "local": true,
      "jugado": true,
      "mis_puntos": 381.39,
-     "puntos_rival": 318.79,
+     "puntos_rival": 321.79,
      "resultado": "WIN",
      "semana": 14
     },
@@ -1975,11 +2065,21 @@
      "rival": "Hinojos Nepres 🏴‍☠️",
      "rival_record": "7-7",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 454.62,
+     "puntos_rival": 358.16,
+     "resultado": "WIN",
+     "semana": 15
+    },
+    {
+     "rival": "VilladeCampos",
+     "rival_record": "7-7",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 15
+     "semana": 16
     }
    ]
   },
@@ -2123,8 +2223,8 @@
      "rival_record": "6-8",
      "local": false,
      "jugado": true,
-     "mis_puntos": 346.62,
-     "puntos_rival": 217.44,
+     "mis_puntos": 348.62,
+     "puntos_rival": 217.94,
      "resultado": "WIN",
      "semana": 14
     },
@@ -2132,10 +2232,10 @@
      "rival": "Pontevedra Candorcas",
      "rival_record": "9-5",
      "local": false,
-     "jugado": false,
-     "mis_puntos": null,
-     "puntos_rival": null,
-     "resultado": null,
+     "jugado": true,
+     "mis_puntos": 297.48,
+     "puntos_rival": 307.78,
+     "resultado": "LOSE",
      "semana": 15
     }
    ]
@@ -2281,7 +2381,7 @@
      "local": false,
      "jugado": true,
      "mis_puntos": 321.94,
-     "puntos_rival": 200.28,
+     "puntos_rival": 201.28,
      "resultado": "WIN",
      "semana": 14
     },
@@ -2289,11 +2389,21 @@
      "rival": "Plencia Blitzers",
      "rival_record": "10-4",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 329.54,
+     "puntos_rival": 286.32,
+     "resultado": "WIN",
+     "semana": 15
+    },
+    {
+     "rival": "Barcelona Trojans",
+     "rival_record": "11-3",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 15
+     "semana": 16
     }
    ]
   },
@@ -2441,6 +2551,16 @@
      "puntos_rival": 79.15,
      "resultado": "WIN",
      "semana": 14
+    },
+    {
+     "rival": "pAnditAmeister's Team",
+     "rival_record": "5-9",
+     "local": true,
+     "jugado": false,
+     "mis_puntos": null,
+     "puntos_rival": null,
+     "resultado": null,
+     "semana": 16
     }
    ]
   }
