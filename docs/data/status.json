@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:58:37+00:00",
+ "generado": "2026-12-24T12:35:04+00:00",
  "ligas": [
   {
    "league_id": 324737,
@@ -286,7 +286,7 @@
     "formateado": "6-8",
     "rank": 9
    },
-   "total_roster": 16,
+   "total_roster": 15,
    "alertas": []
   }
  ]
