@@ -1,24 +1,21 @@
 {
- "generado": "2026-12-29T02:29:14+00:00",
+ "generado": "2026-12-29T11:11:07+00:00",
  "season": 2026,
- "semana": 16,
+ "semana": 17,
  "ligas": [
   {
    "league_id": 324737,
    "liga": "El Capologist Oeste 1ª Division",
    "equipo": "Alicante Buccaneers",
    "partido": {
-    "game_id": "59789665",
-    "rival": "Gasteiz Lions",
-    "rival_record": "8-6",
+    "game_id": "59830158",
+    "rival": "Placita20",
+    "rival_record": "9-5",
     "local": true,
     "jugado": false,
-    "mis_puntos": 153.3,
-    "puntos_rival": 132.5,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -26,17 +23,14 @@
    "liga": "IDP 10 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (IDP10)",
    "partido": {
-    "game_id": "59794452",
-    "rival": "Abaddon",
-    "rival_record": "9-5",
+    "game_id": "59833215",
+    "rival": "Alcalá Eagles",
+    "rival_record": "13-1",
     "local": false,
     "jugado": false,
-    "mis_puntos": 296.58002,
-    "puntos_rival": 223.45998,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -50,17 +44,14 @@
    "liga": "IDP 13 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers",
    "partido": {
-    "game_id": "59794505",
-    "rival": "Galliciense Regnum",
+    "game_id": "59833263",
+    "rival": "Pucela Firefighters",
     "rival_record": "11-3",
     "local": false,
     "jugado": false,
-    "mis_puntos": 341.04,
-    "puntos_rival": 261.56,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -68,17 +59,14 @@
    "liga": "IDP 14 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers",
    "partido": {
-    "game_id": "59794525",
-    "rival": "Ontinyent Ravens",
-    "rival_record": "10-4",
-    "local": false,
+    "game_id": "59833279",
+    "rival": "Lucus Browns",
+    "rival_record": "8-6",
+    "local": true,
     "jugado": false,
-    "mis_puntos": 298.66998,
-    "puntos_rival": 218.0,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.999,
-    "decidido": null
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -98,17 +86,14 @@
    "liga": "SuperFlex 3 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (SF3)",
    "partido": {
-    "game_id": "59794600",
-    "rival": "J8hnnie Eagles",
-    "rival_record": "4-10",
+    "game_id": "59833345",
+    "rival": "Barcelona Bills",
+    "rival_record": "6-8",
     "local": true,
     "jugado": false,
-    "mis_puntos": 119.58,
-    "puntos_rival": 95.119995,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -116,17 +101,14 @@
    "liga": "IDP 17 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (IDP17)",
    "partido": {
-    "game_id": "59794810",
-    "rival": "Burgos’ Penguins",
+    "game_id": "59833511",
+    "rival": "Xixon 13",
     "rival_record": "6-8",
     "local": true,
     "jugado": false,
-    "mis_puntos": 263.71997,
-    "puntos_rival": 226.64,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.98802614,
-    "decidido": null
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -134,17 +116,14 @@
    "liga": "IDP 18 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (🏆🏆)",
    "partido": {
-    "game_id": "59794831",
-    "rival": "Gaelhawk",
-    "rival_record": "7-7",
+    "game_id": "59833531",
+    "rival": "Kanu25",
+    "rival_record": "9-5",
     "local": true,
     "jugado": false,
-    "mis_puntos": 308.5,
-    "puntos_rival": 254.14,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -152,17 +131,14 @@
    "liga": "Classic 12 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (CLA12)",
    "partido": {
-    "game_id": "59794853",
-    "rival": "Wiwiwis",
-    "rival_record": "8-6",
+    "game_id": "59833552",
+    "rival": "Burgos’ Penguins",
+    "rival_record": "9-5",
     "local": true,
     "jugado": false,
-    "mis_puntos": 149.06,
-    "puntos_rival": 183.07999,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.07207165,
-    "decidido": null
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -170,17 +146,14 @@
    "liga": "SuperFlex 4 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (SF4)",
    "partido": {
-    "game_id": "59794953",
-    "rival": "Iruña KC",
-    "rival_record": "4-10",
+    "game_id": "59833639",
+    "rival": "Gaelhawk",
+    "rival_record": "5-9",
     "local": true,
     "jugado": false,
-    "mis_puntos": 138.15,
-    "puntos_rival": 123.26,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -188,17 +161,14 @@
    "liga": "Hot Rod Dynasty",
    "equipo": "Alicante Buccaneers (HRD)",
    "partido": {
-    "game_id": "59792112",
-    "rival": "VilladeCampos",
-    "rival_record": "7-7",
+    "game_id": "59832140",
+    "rival": "Lucus Browns ⭐",
+    "rival_record": "8-6",
     "local": true,
     "jugado": false,
-    "mis_puntos": 356.24005,
-    "puntos_rival": 276.63,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.97,
-    "decidido": null
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -212,17 +182,14 @@
    "liga": "IDP 22 de \"El Comisionado\"",
    "equipo": "Alicante Buccaneers (IDP22)",
    "partido": {
-    "game_id": "59798442",
-    "rival": "Barcelona Trojans",
-    "rival_record": "11-3",
-    "local": false,
+    "game_id": "59838297",
+    "rival": "Holly Underdogs ⚜️🦅",
+    "rival_record": "9-5",
+    "local": true,
     "jugado": false,
-    "mis_puntos": 218.41998,
-    "puntos_rival": 292.74,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 0.0,
-    "decidido": "LOSE"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   },
   {
@@ -230,17 +197,14 @@
    "liga": "III Fantasy CyF - Conf. Fregando Cubiertas",
    "equipo": "Alicante Buccaneers",
    "partido": {
-    "game_id": "59799746",
-    "rival": "pAnditAmeister's Team",
-    "rival_record": "5-9",
+    "game_id": "59837678",
+    "rival": "Founding Father's Scrubs.",
+    "rival_record": "4-10",
     "local": true,
     "jugado": false,
-    "mis_puntos": 76.649994,
-    "puntos_rival": 53.75,
-    "resultado": null,
-    "en_juego": true,
-    "win_prob": 1.0,
-    "decidido": "WIN"
+    "mis_puntos": null,
+    "puntos_rival": null,
+    "resultado": null
    }
   }
  ]
