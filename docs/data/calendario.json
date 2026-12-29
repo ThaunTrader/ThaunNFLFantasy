@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:20:48+00:00",
+ "generado": "2026-12-29T17:39:17+00:00",
  "season": 2026,
  "ligas": [
   {
@@ -151,11 +151,21 @@
      "rival": "Gasteiz Lions",
      "rival_record": "8-6",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 178.25,
+     "puntos_rival": 132.5,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Placita20",
+     "rival_record": "9-5",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -309,8 +319,8 @@
      "rival_record": "7-7",
      "local": true,
      "jugado": true,
-     "mis_puntos": 306.58,
-     "puntos_rival": 258.72,
+     "mis_puntos": 309.08,
+     "puntos_rival": 258.22,
      "resultado": "WIN",
      "semana": 15
     },
@@ -318,11 +328,21 @@
      "rival": "Abaddon",
      "rival_record": "9-5",
      "local": false,
+     "jugado": true,
+     "mis_puntos": 296.58,
+     "puntos_rival": 223.46,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Alcalá Eagles",
+     "rival_record": "13-1",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -476,8 +496,8 @@
      "rival_record": "8-6",
      "local": false,
      "jugado": true,
-     "mis_puntos": 301.84,
-     "puntos_rival": 308.78,
+     "mis_puntos": 304.84,
+     "puntos_rival": 311.78,
      "resultado": "LOSE",
      "semana": 15
     }
@@ -633,8 +653,8 @@
      "rival_record": "9-5",
      "local": false,
      "jugado": true,
-     "mis_puntos": 259.78,
-     "puntos_rival": 241.36,
+     "mis_puntos": 264.78,
+     "puntos_rival": 244.36,
      "resultado": "WIN",
      "semana": 15
     },
@@ -642,11 +662,21 @@
      "rival": "Galliciense Regnum",
      "rival_record": "11-3",
      "local": false,
+     "jugado": true,
+     "mis_puntos": 341.04,
+     "puntos_rival": 261.56,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Pucela Firefighters",
+     "rival_record": "11-3",
+     "local": false,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -800,8 +830,8 @@
      "rival_record": "7-7",
      "local": true,
      "jugado": true,
-     "mis_puntos": 299.38,
-     "puntos_rival": 290.52,
+     "mis_puntos": 299.88,
+     "puntos_rival": 291.52,
      "resultado": "WIN",
      "semana": 15
     },
@@ -809,11 +839,21 @@
      "rival": "Ontinyent Ravens",
      "rival_record": "10-4",
      "local": false,
+     "jugado": true,
+     "mis_puntos": 298.67,
+     "puntos_rival": 217.74,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Lucus Browns",
+     "rival_record": "8-6",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -967,8 +1007,8 @@
      "rival_record": "5-9",
      "local": false,
      "jugado": true,
-     "mis_puntos": 175.16,
-     "puntos_rival": 184.91,
+     "mis_puntos": 174.16,
+     "puntos_rival": 184.41,
      "resultado": "LOSE",
      "semana": 15
     }
@@ -1124,8 +1164,8 @@
      "rival_record": "9-5",
      "local": false,
      "jugado": true,
-     "mis_puntos": 266.4,
-     "puntos_rival": 345.94,
+     "mis_puntos": 266.9,
+     "puntos_rival": 343.94,
      "resultado": "LOSE",
      "semana": 15
     }
@@ -1280,11 +1320,21 @@
      "rival": "J8hnnie Eagles",
      "rival_record": "4-10",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 121.85,
+     "puntos_rival": 95.12,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Barcelona Bills",
+     "rival_record": "6-8",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -1437,11 +1487,21 @@
      "rival": "Burgos’ Penguins",
      "rival_record": "6-8",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 285.12,
+     "puntos_rival": 261.44,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Xixon 13",
+     "rival_record": "6-8",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -1594,11 +1654,21 @@
      "rival": "Gaelhawk",
      "rival_record": "7-7",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 308.5,
+     "puntos_rival": 304.58,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Kanu25",
+     "rival_record": "9-5",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -1751,11 +1821,21 @@
      "rival": "Wiwiwis",
      "rival_record": "8-6",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 182.42,
+     "puntos_rival": 186.58,
+     "resultado": "LOSE",
+     "semana": 16
+    },
+    {
+     "rival": "Burgos’ Penguins",
+     "rival_record": "9-5",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -1908,11 +1988,21 @@
      "rival": "Iruña KC",
      "rival_record": "4-10",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 159.64,
+     "puntos_rival": 123.26,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Gaelhawk",
+     "rival_record": "5-9",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -2066,8 +2156,8 @@
      "rival_record": "7-7",
      "local": true,
      "jugado": true,
-     "mis_puntos": 454.62,
-     "puntos_rival": 358.16,
+     "mis_puntos": 461.62,
+     "puntos_rival": 360.16,
      "resultado": "WIN",
      "semana": 15
     },
@@ -2075,11 +2165,21 @@
      "rival": "VilladeCampos",
      "rival_record": "7-7",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 413.34,
+     "puntos_rival": 281.73,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Lucus Browns ⭐",
+     "rival_record": "8-6",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -2234,7 +2334,7 @@
      "local": false,
      "jugado": true,
      "mis_puntos": 297.48,
-     "puntos_rival": 307.78,
+     "puntos_rival": 309.28,
      "resultado": "LOSE",
      "semana": 15
     }
@@ -2390,7 +2490,7 @@
      "rival_record": "10-4",
      "local": true,
      "jugado": true,
-     "mis_puntos": 329.54,
+     "mis_puntos": 330.54,
      "puntos_rival": 286.32,
      "resultado": "WIN",
      "semana": 15
@@ -2399,11 +2499,21 @@
      "rival": "Barcelona Trojans",
      "rival_record": "11-3",
      "local": false,
+     "jugado": true,
+     "mis_puntos": 222.82,
+     "puntos_rival": 292.74,
+     "resultado": "LOSE",
+     "semana": 16
+    },
+    {
+     "rival": "Holly Underdogs ⚜️🦅",
+     "rival_record": "9-5",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   },
@@ -2556,11 +2666,21 @@
      "rival": "pAnditAmeister's Team",
      "rival_record": "5-9",
      "local": true,
+     "jugado": true,
+     "mis_puntos": 76.65,
+     "puntos_rival": 53.75,
+     "resultado": "WIN",
+     "semana": 16
+    },
+    {
+     "rival": "Founding Father's Scrubs.",
+     "rival_record": "4-10",
+     "local": true,
      "jugado": false,
      "mis_puntos": null,
      "puntos_rival": null,
      "resultado": null,
-     "semana": 16
+     "semana": 17
     }
    ]
   }
