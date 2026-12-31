@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T11:11:07+00:00",
+ "generado": "2026-12-31T11:07:43+00:00",
  "season": 2026,
  "semana": 17,
  "ligas": [
@@ -8,8 +8,8 @@
    "liga": "El Capologist Oeste 1ª Division",
    "equipo": "Alicante Buccaneers",
    "partido": {
-    "game_id": "59830158",
-    "rival": "Placita20",
+    "game_id": "59845534",
+    "rival": "Alicante Shooting Stars",
     "rival_record": "9-5",
     "local": true,
     "jugado": false,
